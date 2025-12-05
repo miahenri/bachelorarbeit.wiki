@@ -4,7 +4,6 @@ Dieses Wiki dokumentiert den Verlauf, die Entscheidungen, Arbeitsschritte und Er
 
 Das Wiki ist nicht als inhaltliche Einführung in das Thema gedacht, sondern als Arbeits- und Projektdokumentation, die den Entwicklungsprozess transparent und nachvollziehbar festhält.
 
----
 
 ## Zweck des Wikis
 
@@ -15,7 +14,6 @@ Das Wiki ist nicht als inhaltliche Einführung in das Thema gedacht, sondern als
 - Ablage von Entwürfen, Screenshots, Skizzen und Prototypen  
 - Vorbereitung und Unterstützung des Schreibprozesses der Bachelorarbeit  
 
----
 
 ## Inhaltliche Bereiche
 
@@ -44,13 +42,11 @@ Das Wiki ist nicht als inhaltliche Einführung in das Thema gedacht, sondern als
 - Herausforderungen und Lösungen  
 - Anpassungen der Ziele oder Vorgehensweisen  
 
----
 
 ## Nutzung des Wikis
 
 Dieses Wiki wird kontinuierlich während des Projektverlaufs erweitert. Es dient als Arbeitsgrundlage und als Ort, an dem alle relevanten Materialien gesammelt und geordnet werden, um die Erstellung der finalen Bachelorarbeit zu unterstützen.
 
----
 
 ## Projektinformationen
 
