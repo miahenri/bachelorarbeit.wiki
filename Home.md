@@ -1,5 +1,3 @@
-# Projekt-Wiki: Bachelorarbeit zu barrierefreien Mikrointeraktionen
-
 Dieses Wiki dokumentiert den Verlauf, die Entscheidungen, Arbeitsschritte und Ergebnisse meiner Bachelorarbeit zur barrierefreien Gestaltung von Mikrointeraktionen im Web. Es dient als zentrale Sammelstelle für Analysen, Notizen, Entwürfe, Gestaltungsentscheidungen und prototypische Ergebnisse, die im Laufe des Projekts entstehen.
 
 Das Wiki ist nicht als inhaltliche Einführung in das Thema gedacht, sondern als Arbeits- und Projektdokumentation, die den Entwicklungsprozess transparent und nachvollziehbar festhält.
