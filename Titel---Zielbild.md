@@ -12,17 +12,17 @@
 
 
 ## Forschungsfragen
-Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
+Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit? <br>
 _Fokus auf Analyse_
 
-Wie können barrierekritische Mikrointeraktionen so gestaltet werden, dass sie den Anforderungen digitaler Barrierefreiheit entsprechen?
-Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
+Wie können barrierekritische Mikrointeraktionen so gestaltet werden, dass sie den Anforderungen digitaler Barrierefreiheit entsprechen?<br>
+Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?<br>
 _Fokus auf gestalterische Lösungen_
 
-Wie wirkt sich die barrierefreie Optimierung ausgewählter Mikrointeraktionen auf die Nutzbarkeit für verschiedene Nutzergruppen aus?
+Wie wirkt sich die barrierefreie Optimierung ausgewählter Mikrointeraktionen auf die Nutzbarkeit für verschiedene Nutzergruppen aus?<br>
 _Fokus auf empirischer Forschung (Wie kommen Ergebnisse bei Nutzern an?)_
 
-Welche Barrieren entstehen durch zentrale Mikrointeraktionen im Web, und wie können diese durch gestalterische und technische Anpassungen reduziert werden?
+Welche Barrieren entstehen durch zentrale Mikrointeraktionen im Web, und wie können diese durch gestalterische und technische Anpassungen reduziert werden?<br>
 _Analyse + Lösung_
 
 
