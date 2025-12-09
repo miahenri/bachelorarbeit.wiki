@@ -39,8 +39,8 @@ Das Ziel dieser Arbeit besteht darin, auf Grundlage einer systematischen Analyse
 - Richtet sich eher an DesignerInnen/Studierende
 
 **Mögliche Titel:** 
-Mikrointeraktionen als Barriere im Web: Eine systematische Analyse und Leitlinien barrierefreier Gestaltung
-Erkennung und Reduktion von Barrieren in Mikrointeraktionen: Ansätze für barrierefreie Webinterfaces
+- Mikrointeraktionen als Barriere im Web: Eine systematische Analyse und Leitlinien barrierefreier Gestaltung
+- Erkennung und Reduktion von Barrieren in Mikrointeraktionen: Ansätze für barrierefreie Webinterfaces
 
 **Mögliche Forschungsfrage: **
 Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
@@ -59,8 +59,8 @@ Das Ziel dieser Arbeit ist die Entwicklung einer interaktiven Pattern Library, d
 - Richtet sich eher an Entwickler/UX-Teams
 
 **Mögliche Titel:**
-Identifikation und Reduktion digitaler Barrieren durch Mikrointeraktionen in modernen Webanwendungen
-Barrieren durch Mikrointeraktionen im Web: Analyse und barrierefreie Gestaltungsmöglichkeiten
+- Identifikation und Reduktion digitaler Barrieren durch Mikrointeraktionen in modernen Webanwendungen
+- Barrieren durch Mikrointeraktionen im Web: Analyse und barrierefreie Gestaltungsmöglichkeiten
 
 **Mögliche Forschungsfrage:**
 Welche Barrieren entstehen durch zentrale Mikrointeraktionen im Web, und wie können diese durch gestalterische und technische Anpassungen reduziert werden?
@@ -76,8 +76,8 @@ Das Ziel dieser Arbeit ist es, exemplarisch ein bestehendes Webinterface umzuges
 - Vorher-Nachher Gegenüberstellung
 
 **Mögliche Titel:**
-Auswirkungen von Mikrointeraktionen auf die digitale Teilhabe: Identifikation und barrierefreie Optimierung
-Eine Analyse des Einflusses von Mikrointeraktionen auf die Barrierefreiheit moderner Webanwendungen
+- Auswirkungen von Mikrointeraktionen auf die digitale Teilhabe: Identifikation und barrierefreie Optimierung
+- Eine Analyse des Einflusses von Mikrointeraktionen auf die Barrierefreiheit moderner Webanwendungen
 
 **Mögliche Forschungsfrage:**
 Wie können barrierekritische Mikrointeraktionen so gestaltet werden, dass sie den Anforderungen digitaler Barrierefreiheit entsprechen?
