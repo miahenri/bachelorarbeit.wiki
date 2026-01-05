@@ -7,4 +7,6 @@ So positiv diese Entwicklungen auch erscheinen mögen, bringen sie zugleich Hera
 Die Ergebnisse werden in einer prototypischen Website aufbereitet, die als praxisorientierter Leitfaden dient. Diese Website stellt die erarbeiteten Prinzipien anschaulich dar, zeigt positive und negative Beispiele und bereitet die zentralen Erkenntnisse so auf, dass EntwicklerInnen und DesignerInnen sie unmittelbar in der Praxis anwenden können. Das Endergebnis umfasst somit sowohl die wissenschaftliche Arbeit als auch eine interaktive, öffentlich zugängliche Ressource zur barrierefreien Gestaltung von Mikrointeraktionen.
 
 Dabei wird besonders auf folgende Fragen eingegangen: Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit? Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web? 
+
+## Methodik
 Nach einer Analyse vorhandener Webinterfaces mit unterschiedlichen Mikrointeraktionen, werden die daraus entstehenden Barrieren aufgezeigt. Aufgrund der Ergebnisse können Gestaltungselemente abgeleitet werden, die dann anhand von ausgewählten Beispielen demonstriert werden können. Die Erkenntnisse werden sowohl in der prototypischen Webseite als auch der schriftlichen Ausarbeitung und dem Projekt Repository festgehalten. 
