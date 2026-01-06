@@ -28,3 +28,6 @@ Hierfür werden typische Mikrointeraktionen ausgewählt, die mithilfe der erarbe
 
 ## Zeit- und Arbeitsplan
 Für die Bearbeitung der Bachelorarbeit inklusive des begleitenden Projekts ist ein Zeitraum von insgesamt neun Wochen vorgesehen. Der Arbeitsprozess gliedert sich in mehrere aufeinander aufbauende Phasen. Zu Beginn erfolgen die Projektvorbereitung sowie die Einarbeitung in die thematischen Grundlagen. Darauf aufbauend werden typische Mikrointeraktionen analysiert und bestehende Barrieren identifiziert. In den darauffolgenden Phasen werden Gestaltungsprinzipien abgeleitet und in einer prototypischen Webanwendung umgesetzt. Die abschließende Phase dient der Evaluation, der Ausarbeitung der schriftlichen Arbeit sowie der finalen Überarbeitung.
+
+## Literatur
+- Saffer, D. (2013). Microinteractions: designing with details. O'Reilly Media, Inc. Sebastopol.
