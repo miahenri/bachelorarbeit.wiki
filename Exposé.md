@@ -11,7 +11,9 @@ In dieser Abschlussarbeit des Studiengangs Medieninformatik wird diesem Problem 
 
 Die Ergebnisse werden in einer prototypischen Website aufbereitet, die als praxisorientierter Leitfaden dient. Diese Website stellt die erarbeiteten Prinzipien anschaulich dar, zeigt positive und negative Beispiele und bereitet die zentralen Erkenntnisse so auf, dass Entwickler*innen und Designer*innen sie unmittelbar in der Praxis anwenden können. Das Endergebnis umfasst somit sowohl die wissenschaftliche Arbeit als auch eine interaktive, öffentlich zugängliche Ressource zur barrierefreien Gestaltung von Mikrointeraktionen.
 
-Dabei wird besonders auf folgende Fragen eingegangen: Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit? Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
+## Forschungfragen
+- Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit? 
+- Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
 
 ## Methodik
 
