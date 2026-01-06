@@ -8,12 +8,12 @@ So positiv diese Entwicklungen auch erscheinen mögen, bringen sie zugleich Hera
 ## Zielsetzung
 In dieser Abschlussarbeit des Studiengangs Medieninformatik wird diesem Problem nachgegangen. Hierzu werden typische Mikrointeraktionen untersucht und im Hinblick auf ihre barriereverursachenden Eigenschaften analysiert. Ziel der Arbeit ist die Ausarbeitung von Gestaltungsprinzipien, die dazu beitragen, Mikrointeraktionen barrierefrei darzustellen.
 
-Die Ergebnisse werden in einer prototypischen Webseite aufbereitet, die als praxisorientierter Leitfaden dient. Diese Website stellt die erarbeiteten Prinzipien anschaulich dar, zeigt positive und negative Beispiele und bereitet die zentralen Erkenntnisse so auf, dass Entwickler*innen und Designer*innen sie unmittelbar in der Praxis anwenden können. Das Endergebnis umfasst somit sowohl die wissenschaftliche Arbeit als auch eine interaktive, öffentlich zugängliche Ressource zur barrierefreien Gestaltung von Mikrointeraktionen.
+Die Ergebnisse werden in einer prototypischen Webseite aufbereitet, die als praxisorientierter Leitfaden dient. Diese Website stellt die erarbeiteten Prinzipien anschaulich dar und bereitet die zentralen Erkenntnisse so auf, dass Entwickler*innen und Designer*innen sie unmittelbar in der Praxis anwenden können. Das Endergebnis umfasst somit sowohl die wissenschaftliche Arbeit als auch eine interaktive, öffentlich zugängliche Ressource zur barrierefreien Gestaltung von Mikrointeraktionen.
 
 ## Abgrenzung des Themas und erwartete Ergebnisse
 Am Ende des Projekts entsteht eine Webanwendung, die Entwicklerinnen und Webdesignerinnen als Unterstützung bei der Gestaltung und Verwendung von Mikrointeraktionen dient. Die Anwendung ist dabei nicht als Pattern Library konzipiert, sondern vielmehr als leitfadenartige Sammlung von Gestaltungsprinzipien im Kontext digitaler Barrierefreiheit.
 
-Die Umsetzung erfolgt anhand typischer Mikrointeraktionen, die exemplarisch in einer Vorher-/Nachher-Ansicht dargestellt werden. Dadurch wird aufgezeigt, an welchen Stellen Barrieren entstehen, wie diese verursacht werden und durch welche gestalterischen Maßnahmen sie vermieden werden können.
+Die Umsetzung erfolgt anhand typischer Mikrointeraktionen, die exemplarisch in einer Vorher-/Nachher-Ansicht dargestellt werden. Dabei wird aufgezeigt, an welchen Stellen Barrieren entstehen, wie diese verursacht werden und durch welche gestalterischen Maßnahmen sie vermieden werden können.
 
 Der Fokus der Arbeit liegt dabei bewusst auf dem gestalterischen Aspekt. Ziel ist es, ein Verständnis dafür zu vermitteln, wie Mikrointeraktionen barrierefrei gestaltet werden sollten, während die technische Umsetzung der einzelnen Elemente eine untergeordnete Rolle einnimmt.
 
@@ -24,7 +24,7 @@ Der Fokus der Arbeit liegt dabei bewusst auf dem gestalterischen Aspekt. Ziel is
 ## Methodik
 Das methodische Vorgehen dieser Arbeit gliedert sich in mehrere aufeinander aufbauende Phasen. Im ersten Schritt werden die Grundlagen von Mikrointeraktionen erarbeitet. Nach einer Analyse vorhandener Webinterfaces mit unterschiedlichen Mikrointeraktionen werden die daraus entstehenden Barrieren aufgezeigt. Auf Grundlage dieser Ergebnisse können Gestaltungsprinzipien abgeleitet werden, die anschließend anhand ausgewählter Beispiele demonstriert werden.
 
-Hierfür werden typische Mikrointeraktionen ausgewählt, die mithilfe der erarbeiteten Prinzipien sowohl in barriereverursachender als auch in barrierefreier Ausprägung dargestellt werden. Die gewonnenen Erkenntnisse werden in der prototypischen Website sowie in der schriftlichen Ausarbeitung und im Projekt-Repository festgehalten. 
+Die gewonnenen Erkenntnisse werden in der prototypischen Website sowie in der schriftlichen Ausarbeitung und im Projekt-Repository festgehalten. 
 
 ## Zeit- und Arbeitsplan
 Für die Bearbeitung der Bachelorarbeit inklusive des begleitenden Projekts ist ein Zeitraum von insgesamt neun Wochen vorgesehen. Der Arbeitsprozess gliedert sich in mehrere aufeinander aufbauende Phasen. Zu Beginn erfolgen die Projektvorbereitung sowie die Einarbeitung in die thematischen Grundlagen. Darauf aufbauend werden typische Mikrointeraktionen analysiert und bestehende Barrieren identifiziert. In den darauffolgenden Phasen werden Gestaltungsprinzipien abgeleitet und in einer prototypischen Webanwendung umgesetzt. Die abschließende Phase dient der Evaluation, der Ausarbeitung der schriftlichen Arbeit sowie der finalen Überarbeitung.
