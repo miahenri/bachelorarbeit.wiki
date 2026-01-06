@@ -3,6 +3,7 @@
 - Issue und Milestone Planung 
 - Zielbild Ausarbeitung
 - Exposé
+- Stakeholderanalyse
 
 ## Dezember '25
 **KW 51**
