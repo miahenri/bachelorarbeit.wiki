@@ -32,4 +32,6 @@ Für die Bearbeitung der Bachelorarbeit inklusive des begleitenden Projekts ist 
 ## Literatur
 - Saffer, D. (2013). Microinteractions: designing with details. O'Reilly Media, Inc. Sebastopol.
 https://books.google.de/books?hl=de&lr=&id=8KM9H-gSfSYC&oi=fnd&pg=PP1&dq=Saffer,+D.+(2013).+Microinteractions:+designing+with+details.+O%27Reilly+Media,+Inc.+Sebastopol.&ots=6my1U5BoL9&sig=nMYe2s4BNxESixBpRJCK-mCQUf0&redir_esc=y#v=onepage&q&f=false
+- World Wide Web Consortium. (2025). Animation from Interactions (Level AAA). 
+https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html#dfn-essential
 
