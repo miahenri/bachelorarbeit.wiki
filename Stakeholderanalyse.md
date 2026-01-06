@@ -5,3 +5,4 @@
 | Sekundär     | Menschen mit verstibulären Einschränkungen    | Gesellschaftlicher Nutzen      | Indirekter Nutzen, persönliches Interesse | Qualitative Inhalte, Verbesserung der Mikrointeraktionen, weniger Barrieren |
 | Sekundär     | Menschen mit verschiedenen Einschränkungen    | Gesellschaftlicher Nutzen      | Indirekter Nutzen, persönliches Interesse | Qualitative Inhalte, Verbesserung der Mikrointeraktionen, weniger Barrieren |
 | Tertiär    | Barrierefreiheits-Organisationen / Vereine   | Gesellschaftlicher Nutzen | Unterstützen Verbreitung & Sichtbarkeit      | Hoher Inklusionswert, Orientierung an realen Bedürfnissen  |
+| Tertiär    | Bildungseinrichtungen, Lehrende, Studierende  | Gesellschaftlicher Nutzen | Gestaltungsprinzipien, Lehrmaterial | Verständnis von Barrieren, Hilfe bei Gestaltung von Mikrointeraktionen |
