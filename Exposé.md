@@ -1,3 +1,4 @@
+# Barrierefreie Gestaltung von Mikrointeraktionen im Web: Identifikation typischer Barrieren und Lösungsansätze
 ## Problem und Motivation
 
 Im Zeitalter des Web 2.0 werden Webanwendungen zunehmend interaktiver. Zu diesem Fortschritt tragen unter anderem Mikrointeraktionen bei, die Webanwendungen interessanter und dynamischer gestalten. Der Begriff Mikrointeraktionen beschreibt dabei kleine Bewegungen, Animationen und Aktionen, die durch Interaktionen der Nutzer*innen ausgelöst werden. Sie sind stets kontextbezogen und erfüllen eine konkrete Aufgabe, indem sie unmittelbares Feedback geben und die Orientierung innerhalb einer Anwendung unterstützen.
