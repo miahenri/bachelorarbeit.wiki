@@ -12,8 +12,8 @@ Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikroint
 
 ## Theoretischer Rahmen
 - Mikrointeraktionen: Definition, Rolle, Chancen, Probleme
-- Digitale Barrierefreiheit im Web
-- Relevante Standards (WCAG)
+- Digitale Barrierefreiheit im Web: Viele Menschen Probleme, Internet wird immer wichtiger -> größere Barrieren für die digitale Teilhabe, Inclusive Design
+- Relevante Standards (WCAG): 2.3.3. Animation from Interaction
 - Relevante Nutzergruppen: vestibuläre, motorische, ... Einschränkungen
 
 ## Methodik
