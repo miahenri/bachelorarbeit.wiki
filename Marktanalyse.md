@@ -20,3 +20,25 @@ https://cieden.com/book/sub-atomic/microinteractions/microinteractions-and-acces
 - Checkliste für Designer (nicht nur auf Barrierefreiheit bezogen)
 - Zeigen Schwierigkeiten von Mikrointeraktionen
 - Vorteile/Gründe für barrierefreie Mikrointeraktionen
+
+https://www.justinmind.com/web-design/micro-interactions
+- Anschauliche Beispiele
+- Nicht nur auf Barrierefreiheit bezogen
+- Gestaltungsprinzipien einbezogen
+- Best Practices
+- Kurzer Abschnitt zu Barrierefreiheit -> keine inhaltlichen Tipps
+
+https://www.uxdesigninstitute.com/blog/how-to-design-micro-interactions/
+- Blogeintrag
+- Step-by-Step Guide für Design von Mikrointeraktionen
+- Empfehlung von Tools und Ressourcen
+- Barrierefreiheits Checkliste (kurz)
+- Beispielbilder (wenige)
+
+
+Fazit: 
+- Keine eigene Webanwendung zu diesem Thema (nur Blogeinträge oder einzelne Artikel)
+- Wenig auf Gestaltungsprinzipien bezogen
+- Keins ist interaktiv (Beispiel-Mikrointeraktionen zum testen), wenig haben überhaupt Bilder
+- Viele Checklisten
+- Vieles nicht auf Barrierefreiheit bezogen, häufig nur der Hinweis auf Accessibility zu achten, aber nicht wie
