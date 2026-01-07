@@ -72,6 +72,7 @@ https://www.uxdesigninstitute.com/blog/how-to-design-micro-interactions/
 - Klar strukturierter Designprozess  
 - Methodische Herangehensweise an Mikrointeraktionen  
 
+---
 
 ## Zusammenfassendes Fazit
 
