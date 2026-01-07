@@ -4,6 +4,8 @@
 - Zielbild Ausarbeitung
 - Exposé
 - Stakeholderanalyse
+- Marktanalyse
+- grobe Struktur schriftliche Arbeit
 
 ## Dezember '25
 **KW 51**
