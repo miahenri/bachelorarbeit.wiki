@@ -76,7 +76,7 @@ https://www.uxdesigninstitute.com/blog/how-to-design-micro-interactions/
 
 ## Zusammenfassendes Fazit
 
-Die Marktanalyse zeigt, dass bestehende Ressourcen zum Thema Mikrointeraktionen überwiegend in Form von Blogeinträgen und Einzelartikeln vorliegen. Eine eigenständige Webanwendung, die sich systematisch mit der barrierefreien Gestaltung von Mikrointeraktionen auseinandersetzt, ist nicht vorhanden.
+Die Marktanalyse zeigt, dass bestehende Ressourcen zum Thema barrierefreie Mikrointeraktionen überwiegend in Form von Blogeinträgen und Einzelartikeln vorliegen. Eine eigenständige Webanwendung, die sich systematisch mit der barrierefreien Gestaltung von Mikrointeraktionen auseinandersetzt, ist nicht vorhanden.
 
 Darüber hinaus liegt der Fokus vieler Beiträge auf allgemeinen Hinweisen oder Checklisten, während konkrete gestalterische Prinzipien, anschauliche Beispiele oder interaktive Demonstrationen weitgehend fehlen. Häufig wird lediglich auf die Bedeutung von Barrierefreiheit hingewiesen, ohne konkrete Umsetzungsmöglichkeiten aufzuzeigen.
 
