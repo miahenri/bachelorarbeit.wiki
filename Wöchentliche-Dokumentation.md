@@ -11,7 +11,6 @@
 **KW 51**
 - Festlegung Zielbild + Forschungsfrage
 - Ausarbeitung Zielbild
-- Anmeldeformular einreichen
 - Recherche
 - Anmeldung Antrag
 
