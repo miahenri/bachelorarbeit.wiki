@@ -17,6 +17,7 @@ https://www.accessibilitychecker.org/blog/microinteractions/
 - Klare Benennung typischer Problemfelder  
 
 
+
 ## Medium – Enhancing Accessibility Through Micro-Interactions  
 https://medium.com/user-experience-3/enhancing-accessibility-through-micro-interactions-9000a2011ee2
 
@@ -29,6 +30,7 @@ https://medium.com/user-experience-3/enhancing-accessibility-through-micro-inter
 **Übernehmbare Aspekte:**
 - Nutzergruppenorientierte Betrachtung  
 - Einordnung von Mikrointeraktionen im Accessibility-Kontext  
+
 
 
 ## Cieden – Microinteractions and Accessibility  
@@ -45,6 +47,7 @@ https://cieden.com/book/sub-atomic/microinteractions/microinteractions-and-acces
 - Kombination aus Problem- und Nutzenperspektive  
 
 
+
 ## Justinmind – Micro Interactions  
 https://www.justinmind.com/web-design/micro-interactions
 
@@ -57,6 +60,7 @@ https://www.justinmind.com/web-design/micro-interactions
 **Übernehmbare Aspekte:**
 - Visuelle Darstellung von Mikrointeraktionen  
 - Strukturierte Präsentation von Best Practices  
+
 
 
 ## UX Design Institute – How to Design Micro-Interactions  
