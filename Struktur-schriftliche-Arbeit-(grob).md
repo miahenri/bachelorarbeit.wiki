@@ -12,6 +12,6 @@
 - Relevante Nutzergruppen: vestibuläre, motorische, ... Einschränkungen
 
 3. Methodik
-4. Forschungsergebnisse
+4. Analyse bestehender Mikrointeraktionen
 5. Diskussion
 6. Fazit
