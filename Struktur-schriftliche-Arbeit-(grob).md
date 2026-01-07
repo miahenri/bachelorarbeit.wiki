@@ -13,5 +13,5 @@
 
 3. Methodik
 4. Analyse bestehender Mikrointeraktionen
-5. Diskussion
+5. Ableitung Gestaltungsprinzipien
 6. Fazit
