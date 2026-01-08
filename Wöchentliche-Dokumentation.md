@@ -6,6 +6,7 @@
 - Stakeholderanalyse
 - Marktanalyse
 - grobe Struktur schriftliche Arbeit
+- erste Literaturrecherche
 
 ## Dezember '25
 **KW 51**
