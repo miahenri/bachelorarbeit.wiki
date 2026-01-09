@@ -5,7 +5,7 @@ Webanwendungen immer interaktiver und dynamischer, mehr Mikrointeraktionen
 Animationen in Mikrointeraktionen können Barrieren auslösen
 - Zielsetzung:
 Ausarbeitung von Gestaltungsprinzipien, begleitende Webanwendung präsentiert Ergebnisse inkl. Vorher-/Nacher-Beispiele
-- Forschunsfragen:
+- Forschungsfragen:
 Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
 Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
 - Aufbau der Arbeit
