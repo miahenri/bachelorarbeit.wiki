@@ -1,6 +1,6 @@
 ## Google Konto Login 
 <img alt="Bildschirmfoto 2026-01-15 um 13 55 16" src="https://github.com/user-attachments/assets/d5bb5dac-12ba-41dd-a5cb-415d304ed749" />￼
-**Formulare + Feedback: **
+**Formulare + Feedback:**
 - Eingabefeld Mail/Passwort
     - Hover: Änderung Pfeilcursor zu Textcursor (I-Balken)
     - Klick: Name Eingabe Feld wird kleiner und rutsch an den oberen Rand des Feldes (Animation) + Fokusumrandung (blau)
@@ -23,8 +23,8 @@
 
 ## Amazon Produktseite und Warenkorb
 <img alt="Bildschirmfoto 2026-01-15 um 14 31 49" src="https://github.com/user-attachments/assets/57beec92-32ad-4a9b-b48f-0f839eeb354e" />
-**Navigation + Fokus**
 
+**Navigation + Fokus** 
 - Navigationsleiste
     - Hover: Fokusumrandung Elemente (weiß), Dropdown Menu öffnet sich
     - Tastatursteuerung: Fokusumrandung (orange + dicker)
@@ -64,7 +64,6 @@
 ## Spotify Web Player
 <img alt="Bildschirmfoto 2026-01-15 um 15 32 26" src="https://github.com/user-attachments/assets/98bf3be4-c549-495e-b38e-e6560baadd82" />
 **Navigation + Fokus**
-
 - Suchleiste
     - Hover: Farbänderung Hintergrund + minimale Fokusumrandung (klein + wenig Kontrast) + Cursorveränderung zu Textcursor (I-Balken)
 - Icons (Navigationsleiste)
