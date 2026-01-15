@@ -1,6 +1,6 @@
 ## Google Konto Login 
 <img alt="Bildschirmfoto 2026-01-15 um 13 55 16" src="https://github.com/user-attachments/assets/d5bb5dac-12ba-41dd-a5cb-415d304ed749" />￼
-**Formulare + Feedback:**
+**Formulare + Feedback**
 - Eingabefeld Mail/Passwort
     - Hover: Änderung Pfeilcursor zu Textcursor (I-Balken)
     - Klick: Name Eingabe Feld wird kleiner und rutsch an den oberen Rand des Feldes (Animation) + Fokusumrandung (blau)
@@ -15,7 +15,7 @@
     - Ausgewählte Sprache blau hinterlegt (1.32:1, kleiner Kontrast zu normalem weißen Feld)
     - Hover: Feld mit Sprache wird grau hinterlegt (1.09:1, ebenfalls kleiner Kontrast zu normalem weißen Feld) (blau-grau-Kontrast: 1.2:1)
 
-**Status + Systemfeedback:** 
+**Status + Systemfeedback** 
 - Ladevorgang
     - Blauer Balken am oberen Rand des Feldes zieht sich von links nach rechts über Länge des Felds (nicht Bildschirmlänge)
     - Beim fertigen Ladevorgang: neue Seite angezeigt
@@ -85,7 +85,7 @@
     - Hover: Hingergrund heller + grüner Playbutton erscheint
     - Klick: Zustandsänderung (Song wird abgespielt)
 
-**Formulare + Feedback **
+**Formulare + Feedback**
 - Eingabefeld Mail Anmeldung 
     - Fokusumrandung von grau zu weiß + dicker
 
