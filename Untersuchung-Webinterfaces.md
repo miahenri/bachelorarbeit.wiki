@@ -22,7 +22,7 @@
 
 
 ## Amazon Produktseite und Warenkorb
-<img width="2940" height="1912" alt="Bildschirmfoto 2026-01-15 um 14 31 49" src="https://github.com/user-attachments/assets/57beec92-32ad-4a9b-b48f-0f839eeb354e" />
+<img alt="Bildschirmfoto 2026-01-15 um 14 31 49" src="https://github.com/user-attachments/assets/57beec92-32ad-4a9b-b48f-0f839eeb354e" />
 **Navigation + Fokus**
 - Navigationsleiste
     - Hover: Fokusumrandung Elemente (weiß), Dropdown Menu öffnet sich
@@ -61,8 +61,7 @@
     - Deutliche Meldung (Wo vorher Produkt im Warenkorb angezeigt wurde) "Artikel x wurde entfernt aus: Einkaufswagen"
 
 ## Spotify Web Player
-<img width="2940" height="1912" alt="Bildschirmfoto 2026-01-15 um 15 32 26" src="https://github.com/user-attachments/assets/98bf3be4-c549-495e-b38e-e6560baadd82" />
-￼
+<img alt="Bildschirmfoto 2026-01-15 um 15 32 26" src="https://github.com/user-attachments/assets/98bf3be4-c549-495e-b38e-e6560baadd82" />
 **Navigation + Fokus**
 - Suchleiste
     - Hover: Farbänderung Hintergrund + minimale Fokusumrandung (klein + wenig Kontrast) + Cursorveränderung zu Textcursor (I-Balken)
