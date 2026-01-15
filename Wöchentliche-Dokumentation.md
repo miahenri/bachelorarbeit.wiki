@@ -1,4 +1,9 @@
 ## Januar '26
+**KW 3**
+- Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
+- Nutzergruppen zuordnen
+- Analyse der Barrieren in gefunden Mikrointeraktionen
+
 **KW 2**
 - Issue und Milestone Planung 
 - Zielbild Ausarbeitung
