@@ -100,3 +100,41 @@
     - In Leiste (unten): Playbutton Veränderung zu Pause
 - Shuffle/Repeat
     - Farbänderung zu grün + Punkt unter Icon
+
+## Stripe
+<img alt="Bildschirmfoto 2026-01-15 um 17 10 42" src="https://github.com/user-attachments/assets/7a9806eb-ff89-4440-baaf-5611a2fec82d" />
+**Navigation + Fokus**
+- Navigationsleiste Items
+    - Hover: Kontrast sinkt (Schrift wird durchsichtiger) + Dropdown Pfeil dreht sich (horizontal) + Dropdown Menu öffnet sich, bei vertikalem Pfeil zusätzliche Linie (Animation)
+    - Klick: Hover Effekte an/aus
+    - Tastatursteuerung: Fokusumrandung blau und weiß gedoppelt), bei Dropdown Menu gleicher Effekt wie Hover
+- Buttons
+    - Hover: Farbe Hintergrund von lila zu dunkelgrau/schwarz + vertikaler Pfeil Animation + Pfeilcursor wird zu Pointer (Hand)
+    - Tastatursteuerung: Fokusumrandung blau (ohne Farbänderung/Animation des Buttons)
+- Links (lila) 
+    - Hover: Farbänderung Text von Lila zu dunkel (Nicht unterstrichen, fetter oder größer)
+    - Tastatursteuerung: Fokusumrandung (Button verändert sich nicht)
+- Insgesamt (außer Navigationsleiste) alle klickerten Elemente (Buttons, Links) farblich gleich markiert (lila, bei dunklem Hintergrund blau)
+- Links in Textelementen in fett und lila
+- größere Elemente (klickbare Vorschau Cards)
+    - Hover: Beschreibung rutscht hoch (Animation) + Bild verändert sich (Hintergrund ändert Farbe) + Schatten auf der Card
+- Scrolleffekte (Videoanimation startet/taucht auf/verschwindet)
+- Verlinkungen Dropdownmenu Navigationsleiste
+    - Hover: Text dicker + dunkler + Pfeilanimation erscheint + Erklärung erscheint darunter (Smoother Übergang/Animation) 
+        - Durch Erklärung rutschen alle Link Elemente darunter nach unten und wieder hoch wenn Hover endet
+    - Tastatursteuerung: Fokusumrandung blau
+- Vorschaubild
+    - Hover: Bild zoomt raus + Beschreibung rutscht hoch + neuer Link erscheint unter Beschreibung (noch auf Bild)
+
+**Formulare + Feedback** 
+- Eingabefeld Mail
+    - Hover: Cursoränderung zu Textcursor
+    - Klick: Dicke Fokusumrandung Blau
+
+**Status + Systemfeedback**
+- Anmelde Button aktiviert erst wenn Mail + Passwort eingegeben (Kontrast erhöht -> klickbar
+- Fehler bei Anmeldung
+    - Anmeldefrist (Formular) wackelt horizontal + Rote Fehlermeldung über Anmelde Button 
+
+**Zustandsänderungen**
+- Anmelde Button
