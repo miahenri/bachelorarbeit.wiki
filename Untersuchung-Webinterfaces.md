@@ -1,5 +1,5 @@
 ## Google Konto Login 
-<img width="2940" height="1912" alt="Bildschirmfoto 2026-01-15 um 13 55 16" src="https://github.com/user-attachments/assets/d5bb5dac-12ba-41dd-a5cb-415d304ed749" />￼
+<img alt="Bildschirmfoto 2026-01-15 um 13 55 16" src="https://github.com/user-attachments/assets/d5bb5dac-12ba-41dd-a5cb-415d304ed749" />￼
 **Formulare + Feedback: **
 - Eingabefeld Mail/Passwort
     - Hover: Änderung Pfeilcursor zu Textcursor (I-Balken)
