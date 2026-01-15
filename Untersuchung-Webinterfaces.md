@@ -37,7 +37,7 @@
     - Hover: Fast unmerkliche Frabänderung Hintergrund + Pfeilcursor wird zu Hand (Pointer)
     - Fokusumrandung grau (nicht mehr so deutlich wie bei Navigationsleiste)
 
-**Formulare + Feedback **
+**Formulare + Feedback**
 - Eingabefeld Mail bei Anmeldung
     - Fokusumrandung Feld (blau, wenig Kontrast)
 - Eingabefeld Passwort
@@ -63,6 +63,7 @@
 
 ## Spotify Web Player
 <img alt="Bildschirmfoto 2026-01-15 um 15 32 26" src="https://github.com/user-attachments/assets/98bf3be4-c549-495e-b38e-e6560baadd82" />
+
 **Navigation + Fokus**
 - Suchleiste
     - Hover: Farbänderung Hintergrund + minimale Fokusumrandung (klein + wenig Kontrast) + Cursorveränderung zu Textcursor (I-Balken)
