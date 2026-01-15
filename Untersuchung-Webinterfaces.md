@@ -103,6 +103,7 @@
 
 ## Stripe
 <img alt="Bildschirmfoto 2026-01-15 um 17 10 42" src="https://github.com/user-attachments/assets/7a9806eb-ff89-4440-baaf-5611a2fec82d" />
+
 **Navigation + Fokus**
 - Navigationsleiste Items
     - Hover: Kontrast sinkt (Schrift wird durchsichtiger) + Dropdown Pfeil dreht sich (horizontal) + Dropdown Menu öffnet sich, bei vertikalem Pfeil zusätzliche Linie (Animation)
