@@ -170,3 +170,15 @@
     - Meldung in roter Schrift mit leicht rötlichem Hintergrund
 
 **Zustandsänderungen:**
+
+
+# Ergebnisse im Überblick
+
+| Seite / Seitentyp | Navigation & Fokus | Formulare & Feedback | Status & Systemfeedback | Zustandsänderungen | Animationen & Bewegung |
+|------------------|--------------------|----------------------|-------------------------|--------------------|------------------------|
+| **Google Konto Login (Formularseite)** | Fokusumrandung bei Klick und Tastatursteuerung, Hover teils nur über Cursoränderung, Links bei Hover unterstrichen | Eingabefelder mit animiertem Label (kleiner + nach oben), Fokusumrandung blau, gleiche Effekte bei Tastatur | Ladebalken am oberen Rand des Formularbereichs | E-Mail auf Folgeseite eingerahmt und visuell fixiert | Label-Verschiebung beim Fokus, Ladebalken-Animation |
+| **Amazon Produktseite & Warenkorb (Online-Shop)** | Deutliche Fokusumrandung bei Tastatur, Hover-Zustände teils nur minimale Farbänderung, unterschiedliche Fokusdarstellung je Element | Fokusumrandungen bei Eingabefeldern (blau/grau), wenig Kontrast | Ladezustände überwiegend nur über Browseranzeige | Warenkorb-Zahl ändert sich, Texte im Warenkorb passen sich an, Meldung bei Entfernen von Artikeln | Kaum Animationen, überwiegend Zustandswechsel durch Seitenreload |
+| **Spotify Web Player (Web-App)** | Hover-Zustände mit Farb-, Größenänderung und Icon-Einblendung, deutliche Fokusumrandungen bei Tastatur | Fokusumrandung bei Eingabefeldern, Fehlermeldungen mit Icon, Text und Fokusfarbe | Fehlermeldungen bei falscher Eingabe, visuell stark hervorgehoben | Play/Pause-Status durch Icon-, Farb- und Textänderung, Soundwaves statt Tracknummer | Viele kombinierte Animationen bei Hover, Play-Status und Listeninteraktion |
+| **Stripe (Marketing-/Produktseite)** | Fokusumrandungen bei Tastatur, Hover-Effekte mit Farb- und Kontraständerung, animierte Dropdowns | Fokusumrandung bei Eingabefeldern, Button erst aktiv bei vollständiger Eingabe | Fehlermeldung mit rotem Text, Formular wackelt horizontal | Aktivierung/Deaktivierung von Buttons, Dropdown-Zustände | Viele gleichzeitige Animationen (Verschieben, Pfeilanimationen, Scroll-Animationen, Zoom-Effekte) |
+| **Serviceportal Berlin (Service Portal / Verwaltung)** | Fokusumrandung bei Eingabefeldern deutlich sichtbar, Hover meist nur Cursoränderung oder Unterstreichung | Kaum visuelles Formularfeedback, Fokus sichtbar bei Klick | Fehlermeldung als roter Text mit leicht gefärbtem Hintergrund | Menü öffnet sich, Seitenleiste fährt aus | Sehr kurze oder kaum wahrnehmbare Übergänge, insgesamt wenig Bewegung |
+
