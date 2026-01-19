@@ -1,8 +1,4 @@
-# Vergleich von Mikrointeraktionstypen
-
 Dieses Kapitel fasst beobachtete Gemeinsamkeiten und Unterschiede verschiedener Arten von Mikrointeraktionen zusammen. Der Fokus liegt auf der Gegenüberstellung von Maus- und Tastatursteuerung.
-
----
 
 ## Links
 
