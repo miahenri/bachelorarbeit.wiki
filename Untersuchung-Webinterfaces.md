@@ -142,7 +142,7 @@
 
 
 ## Service Portal Berlin￼
-<img width="2940" height="1912" alt="Bildschirmfoto 2026-01-19 um 12 17 12" src="https://github.com/user-attachments/assets/846f2e73-af70-43b3-8577-79b13783c3d7" />
+<img alt="Bildschirmfoto 2026-01-19 um 12 17 12" src="https://github.com/user-attachments/assets/846f2e73-af70-43b3-8577-79b13783c3d7" />
 
 **Navigation + Fokus:**
 - Navigationsleiste Icons
