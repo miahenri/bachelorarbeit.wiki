@@ -17,7 +17,6 @@ Dieses Kapitel fasst beobachtete Gemeinsamkeiten und Unterschiede verschiedener 
 **Gemeinsamkeit:**  
 Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig stärker umrissen ist.
 
----
 
 ## Buttons
 
@@ -36,7 +35,6 @@ Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig st�
 **Gemeinsamkeit:**  
 Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung.
 
----
 
 ## Dropdown-Menüs / Aufklappmenüs
 
@@ -76,7 +74,6 @@ Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterschei
 **Gemeinsamkeit:**  
 Hover-Zustände sind deutlich komplexer gestaltet als Fokuszustände.
 
----
 
 ## Ladevorgänge / Systemfeedback
 
@@ -94,7 +91,6 @@ Hover-Zustände sind deutlich komplexer gestaltet als Fokuszustände.
 **Gemeinsamkeit:**  
 Systemfeedback ist unabhängig von der Art der Interaktion.
 
----
 
 ## Icons
 
