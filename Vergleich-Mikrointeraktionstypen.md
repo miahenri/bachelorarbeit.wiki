@@ -54,7 +54,6 @@ Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung.
 **Gemeinsamkeit:**  
 Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterscheidet sich.
 
----
 
 ## Cards / größere klickbare Elemente
 
