@@ -139,3 +139,34 @@
 
 **Zustandsänderungen**
 - Anmelde Button
+
+
+## Service Portal Berlin￼
+<img width="2940" height="1912" alt="Bildschirmfoto 2026-01-19 um 12 17 12" src="https://github.com/user-attachments/assets/846f2e73-af70-43b3-8577-79b13783c3d7" />
+
+**Navigation + Fokus:**
+- Navigationsleiste Icons
+    - Hover: Cursoränderung zu Pointer (Hand)
+    - Klick: Seitenleiste fährt raus (relativ schnell)
+- Suchleiste (Startseite)
+    - Hover: Cursoränderung zu Text-Balken 
+    - Klick: Minimaler Schatten (fast nicht zu sehen)
+- Icons (klickbar)
+    - Hover: Cursoränderung zu Hand Pointer
+- Links
+    - Normal: blau
+    - Hover: Unterstrichen 
+- Menu
+    - Links Hover: Unterstrichen
+    - Klick: Dropdown Menu öffnet sich, sehr schneller Übergang
+- Suchleite (Suchseite)
+    - Hover: Cursor wechselt zu Text-Balken
+    - Klick: Fokusumrandung (dick und blau)
+
+**Formulare + Feedback:**
+
+**Status + Systemfeedback:**  
+- Fehlermeldung (kein Ergebnis bei Suche)
+    - Meldung in roter Schrift mit leicht rötlichem Hintergrund
+
+**Zustandsänderungen:**
