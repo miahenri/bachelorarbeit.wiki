@@ -23,9 +23,9 @@ Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig st�
 ### Gemeinsame Muster
 - Buttons reagieren bei Hover meist mit:
   - leichten Farbänderungen (Use of Color)
-  - teilweise Schatten  
+  - teilweise Schatten (Non-Text Contrast)
   - Cursorwechsel zu Pointer (Hand).
-- Die visuelle Rückmeldung ist häufig subtil.
+- Die visuelle Rückmeldung ist häufig subtil. (Non-Text Contrast)
 
 ### Tastatursteuerung
 - Bei Tastaturfokus erscheint nahezu immer eine Fokusumrandung.
@@ -62,11 +62,11 @@ Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterschei
   - Hintergrundänderung  
   - Schatten  
   - Verschiebung von Inhalten  
-  - Einblendung zusätzlicher Informationen oder Icons.
+  - Einblendung zusätzlicher Informationen oder Icons. (Content on Hover or Focus)
 - Mehrere Effekte treten oft gleichzeitig auf.
 
 ### Tastatursteuerung
-- Bei Tastaturfokus ist meist nur eine Fokusumrandung sichtbar.
+- Bei Tastaturfokus ist meist nur eine Fokusumrandung sichtbar. (Non-Text Contrast)
 - Hover-spezifische Effekte wie Verschiebungen oder Einblendungen fehlen häufig.
 - Der visuelle Unterschied zwischen Hover und Fokus ist hier besonders ausgeprägt.
 
@@ -97,7 +97,7 @@ Systemfeedback ist unabhängig von der Art der Interaktion.
 - Icons reagieren bei Hover häufig mit:
   - Farbänderung  
   - Größenänderung  
-  - Einblendung von Beschreibungen  
+  - Einblendung von Beschreibungen (System on Hover or Focus)
   - Wechsel zwischen Outline- und gefülltem Zustand.
 - Icons fungieren häufig als eigenständige Interaktionselemente.
 
