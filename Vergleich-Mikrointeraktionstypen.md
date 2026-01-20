@@ -3,10 +3,10 @@ Dieses Kapitel fasst beobachtete Gemeinsamkeiten und Unterschiede verschiedener 
 ## Links
 
 ### Gemeinsame Muster
-- Links sind überwiegend farblich hervorgehoben (z. B. blau oder lila).
+- Links sind überwiegend farblich hervorgehoben (z. B. blau oder lila). (Use of Color)
 - Beim Hover erfolgt häufig:
   - eine Unterstreichung  
-  - oder eine Farbänderung (heller/dunkler).
+  - oder eine Farbänderung (heller/dunkler). (Use of Color)
 - In Navigationsleisten werden Hover-Zustände teilweise durch Größenänderungen oder Icon-Veränderungen ergänzt.
 
 ### Tastatursteuerung
@@ -22,7 +22,7 @@ Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig st�
 
 ### Gemeinsame Muster
 - Buttons reagieren bei Hover meist mit:
-  - leichten Farbänderungen  
+  - leichten Farbänderungen (Use of Color)
   - teilweise Schatten  
   - Cursorwechsel zu Pointer (Hand).
 - Die visuelle Rückmeldung ist häufig subtil.
@@ -44,7 +44,7 @@ Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung.
   - kurzen Animationen  
   - Pfeilbewegungen  
   - oder leichten Übergängen verbunden.
-- Hover-Zustände verändern oft Farbe oder Kontrast des Menüeintrags.
+- Hover-Zustände verändern oft Farbe oder Kontrast des Menüeintrags. (Use of Color)
 
 ### Tastatursteuerung
 - Die Öffnung erfolgt auch bei Tastatursteuerung.
@@ -92,7 +92,7 @@ Systemfeedback ist unabhängig von der Art der Interaktion.
 
 
 ## Icons
-
+ 
 ### Gemeinsame Muster
 - Icons reagieren bei Hover häufig mit:
   - Farbänderung  
