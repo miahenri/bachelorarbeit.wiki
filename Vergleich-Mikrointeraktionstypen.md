@@ -107,7 +107,7 @@ Systemfeedback ist unabhängig von der Art der Interaktion
 - Der Funktionszustand (aktiv/inaktiv) bleibt visuell erkennbar
 
 **Gemeinsamkeit:**  
-Icons nutzen starke visuelle Zustandsänderungen, Fokus wird jedoch meist ausschließlich über
+Icons nutzen starke visuelle Zustandsänderungen, Fokus wird jedoch meist ausschließlich über Umrandungen dargestellt.
 
 
 ## Formulare & Validierung
@@ -121,10 +121,16 @@ Icons nutzen starke visuelle Zustandsänderungen, Fokus wird jedoch meist aussch
 ### Tastatursteuerung
 - Die Tastatursteuerung unterscheiden sich in den meisten Fällen nicht von der Steuerung mit Cursor
 
+**Gemeinsamkeit:**  
+Formularfelder reagieren auf Klick mit deutlichen visuellen Veränderungen.
+
 ## Scroll-basierte Interaktionen
 ### Gemeinsame Muster
 - Automatischer Auslöser für Start der Animation
 - häufig ohne Pause Option
 
-
 ### Tastatursteuerung 
+- Die Scroll-basierten Interaktionen unterscheiden sich nicht zwischen Maus- und Tastatursteuerung
+
+**Gemeinsamkeit:**  
+Scroll-basierte Interaktionen werden durch automatisierte Auslöser gestartet und beendet. Bei Tastatursteuerung verändert sich dies nicht.
