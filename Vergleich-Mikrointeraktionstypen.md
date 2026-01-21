@@ -15,8 +15,12 @@ Dieses Kapitel fasst beobachtete Gemeinsamkeiten und Unterschiede verschiedener 
 - Fokusdarstellung unterscheidet sich häufig deutlich vom Hover-Zustand
 
 **Gemeinsamkeit:**  
-Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig stärker umrissen ist
+Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig stärker umrissen ist.
 
+**Mögliche Barrieren:**
+- Zustandsänderungen werden (teilweise) ausschließlich über Farbe kommuniziert (Use of Color)
+- Unterschiedliche Darstellung von Hover und Fokus erschwert Wiedererkennung (Focus Visible, Focus Appearance, Consistent Identification)
+- Link-Zweck ist bei rein visueller Hervorhebung nicht immer eindeutig (Link Purpose (In Context), Link Purpose (Link Only))
 
 ## Buttons
 
@@ -33,8 +37,12 @@ Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig st�
 - Fokusumrandungen sind oft deutlicher als Hover-Effekte
 
 **Gemeinsamkeit:**  
-Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung
+Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung.
 
+**Mögliche Barrieren:**
+- Geringe Unterscheidbarkeit zwischen Normal- und Hover-Zustand (Non-Text Contrast, Use of Color)
+- Nicht eindeutige visuelle Rückmeldung zwischen Maus- und Tastatursteuerung (Focus Visible/Appearance)
+- Fokusdarstellung dominiert gegenüber Hover-Rückmeldung (Focus Visible/Appearance)
 
 ## Dropdown-Menüs / Aufklappmenüs
 
@@ -52,8 +60,12 @@ Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung
 - Der Fokus wird durch eine Umrandung angezeigt
 
 **Gemeinsamkeit:**  
-Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterscheidet sich
+Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterscheidet sich.
 
+**Mögliche Barrieren:**
+- Zusätzliche Informationen oder Zustandsänderungen nur bei Hover sichtbar (Content on Hover or Focus, Animations from Interactions)
+- Animationen fehlen bei Tastatursteuerung, visuelle Rückmeldung unterscheidet sich nicht (Content on Hover or Focus, Focus Appearance, On Focus, Animations from Interactions)
+- Änderungen beim Focus können unerwartet auftreten (On Focus, Focus Visible, Focus Appearance)
 
 ## Cards / größere klickbare Elemente
 
@@ -71,8 +83,12 @@ Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterschei
 - Der visuelle Unterschied zwischen Hover und Fokus ist hier besonders ausgeprägt
 
 **Gemeinsamkeit:**  
-Hover-Zustände sind deutlich komplexer gestaltet als Fokuszustände
+Hover-Zustände sind deutlich komplexer gestaltet als Fokuszustände.
 
+**Mögliche Barrieren:**
+- Inhalte sind nur bei Hover sichtbar (Content on Hover or Focus, Animations from Interactions)
+- Komplexe visuelle Veränderungen können überfordern (Animations from Interactions, Focus Appearance, On Focus)
+- Fokuszustand vermittelt weniger Information als Hover (Consistent Identification, Focus Appearance)
 
 ## Ladevorgänge / Systemfeedback
 
@@ -88,8 +104,11 @@ Hover-Zustände sind deutlich komplexer gestaltet als Fokuszustände
 - Das Feedback ist zustandsabhängig, nicht eingabegeräteabhängig
 
 **Gemeinsamkeit:**  
-Systemfeedback ist unabhängig von der Art der Interaktion
+Systemfeedback ist unabhängig von der Art der Interaktion.
 
+**Mögliche Barrieren:**
+- Keine Möglichkeit, zeitbasierte Abläufe zu beeinflussen (Timing Adjustable, Pause, Stop, Hide)
+- Bewegungen können nicht angehalten oder reduziert werden (Seizures and Physical Reactions, Animations from Interactions)
 
 ## Icons
  
@@ -109,6 +128,10 @@ Systemfeedback ist unabhängig von der Art der Interaktion
 **Gemeinsamkeit:**  
 Icons nutzen starke visuelle Zustandsänderungen, Fokus wird jedoch meist ausschließlich über Umrandungen dargestellt.
 
+**Mögliche Barrieren:**
+- Bedeutungen werden primär visuell vermittelt (Use of Color, Focus Visible, Non-Text Contrast)
+- Zusatzinformationen nur bei Hover verfügbar (Content on Hover or Focus)
+- Fokuszustand vermittelt weniger Kontext als Hover (Consistent Identification, Focus Visible, Focus Appearance)
 
 ## Formulare & Validierung
 ### Gemeinsame Muster
@@ -124,6 +147,10 @@ Icons nutzen starke visuelle Zustandsänderungen, Fokus wird jedoch meist aussch
 **Gemeinsamkeit:**  
 Formularfelder reagieren auf Klick mit deutlichen visuellen Veränderungen.
 
+**Mögliche Barrieren:**
+- Visuelles Feedback dominiert (Non-Text Contrast)
+- Fehler- oder Zustandsänderungen können unerwartet auftreten (On Input, Input Assistance, Focus Appearance)
+
 ## Scroll-basierte Interaktionen
 ### Gemeinsame Muster
 - Automatischer Auslöser für Start der Animation
@@ -134,3 +161,8 @@ Formularfelder reagieren auf Klick mit deutlichen visuellen Veränderungen.
 
 **Gemeinsamkeit:**  
 Scroll-basierte Interaktionen werden durch automatisierte Auslöser gestartet und beendet. Bei Tastatursteuerung verändert sich dies nicht.
+
+**Mögliche Barrieren:**
+- Bewegung ohne explizite Nutzeraktion (Pause, Stop, Hide, Animations from Interactions, Motion Actuation)
+- Keine Möglichkeit, Animationen anzuhalten oder zu reduzieren (Pause, Stop, Hide, Seizures and Physical Reactions)
+- Potenziell belastende visuelle Reize (Seizures and Physical Reactions, Animations from Interactions)
