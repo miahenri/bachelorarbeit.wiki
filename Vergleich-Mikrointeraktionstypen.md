@@ -3,10 +3,10 @@ Dieses Kapitel fasst beobachtete Gemeinsamkeiten und Unterschiede verschiedener 
 ## Links
 
 ### Gemeinsame Muster
-- Links sind überwiegend farblich hervorgehoben (z. B. blau oder lila). (Use of Color)
+- Links sind überwiegend farblich hervorgehoben (z. B. blau oder lila) _(Use of Color)_
 - Beim Hover erfolgt häufig:
   - eine Unterstreichung  
-  - oder eine Farbänderung (heller/dunkler) (Use of Color)
+  - oder eine Farbänderung (heller/dunkler) _(Use of Color)_
 - In Navigationsleisten werden Hover-Zustände teilweise durch Größenänderungen oder Icon-Veränderungen ergänzt
 
 ### Tastatursteuerung
@@ -22,10 +22,10 @@ Hover und Fokus werden unterschiedlich visualisiert, wobei der Fokus häufig st�
 
 ### Gemeinsame Muster
 - Buttons reagieren bei Hover meist mit:
-  - leichten Farbänderungen (Use of Color)
-  - teilweise Schatten (Non-Text Contrast)
+  - leichten Farbänderungen _(Use of Color)_
+  - teilweise Schatten _(Non-Text Contrast)_
   - Cursorwechsel zu Pointer (Hand)
-- Die visuelle Rückmeldung ist häufig subtil (Non-Text Contrast)
+- Die visuelle Rückmeldung ist häufig subtil _(Non-Text Contrast)_
 
 ### Tastatursteuerung
 - Bei Tastaturfokus erscheint nahezu immer eine Fokusumrandung
@@ -44,7 +44,7 @@ Buttons besitzen konsistent eine Fokusumrandung bei Tastatursteuerung
   - kurzen Animationen  
   - Pfeilbewegungen  
   - oder leichten Übergängen verbunden
-- Hover-Zustände verändern oft Farbe oder Kontrast des Menüeintrags (Use of Color)
+- Hover-Zustände verändern oft Farbe oder Kontrast des Menüeintrags _(Use of Color)_
 
 ### Tastatursteuerung
 - Die Öffnung erfolgt auch bei Tastatursteuerung
@@ -62,11 +62,11 @@ Die funktionale Interaktion ist identisch, die visuelle Ausgestaltung unterschei
   - Hintergrundänderung  
   - Schatten  
   - Verschiebung von Inhalten  
-  - Einblendung zusätzlicher Informationen oder Icons (Content on Hover or Focus)
+  - Einblendung zusätzlicher Informationen oder Icons _(Content on Hover or Focus)_
 - Mehrere Effekte treten oft gleichzeitig auf
 
 ### Tastatursteuerung
-- Bei Tastaturfokus ist meist nur eine Fokusumrandung sichtbar. (Non-Text Contrast)
+- Bei Tastaturfokus ist meist nur eine Fokusumrandung sichtbar _(Non-Text Contrast)_
 - Hover-spezifische Effekte wie Verschiebungen oder Einblendungen fehlen häufig
 - Der visuelle Unterschied zwischen Hover und Fokus ist hier besonders ausgeprägt
 
