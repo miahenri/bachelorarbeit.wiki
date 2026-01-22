@@ -1,4 +1,7 @@
 ## Januar '26
+**KW 4**
+- Detaillierte Analyse der Ursachen der Barrieren
+
 **KW 3**
 - Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
 - Nutzergruppen zuordnen
