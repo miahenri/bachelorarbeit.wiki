@@ -53,7 +53,7 @@ Tobias nutzt überwiegend die Tastatur zur Navigation und bedient Webinterfaces 
   - Lernschwierigkeiten
   - Multiple Sklerose
 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/80e11c3a-356b-4dd2-ac7e-4faf90245cc9" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/7bce4161-5bef-4ab6-996a-d6d49498c4b0" />
 
 **Persona**  
 Lea Sonbacher  
