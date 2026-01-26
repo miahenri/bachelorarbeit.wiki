@@ -87,6 +87,8 @@ Jonas arbeitet täglich mit Webinterfaces und reagiert empfindlich auf Bewegung,
 - Zum Beispiel Schwerhörigkeit, Gehörlosigkeit
 - Hören häufig nicht viel oder haben Probleme mit Hintergrundgeräuschen
 
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/d391bb23-a6b1-4d2e-91e4-99b9553c5df0" />
+
 **Persona**  
 Miriam Leitz  
 Alter: 29  
