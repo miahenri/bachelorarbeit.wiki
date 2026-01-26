@@ -5,10 +5,10 @@
 
 **Persona**
 Anna Martin 
-> Alter: 32 
-> Beruf: Projektmanagerin 
-> Einschränkung: Sehschwäche und reduzierte Kontrastwahrnehmung
-> Nutzung digitaler Systeme: > Anna nutzt Webanwendungen täglich beruflich und privat. Sie verwendet eine Bildschirmvergrößerung und ist auf klare visuelle Strukturen angewiesen. Feine Unterschiede in Farbe oder Kontrast nimmt sie nur eingeschränkt wahr.
+* Alter: 32 
+* Beruf: Projektmanagerin 
+* Einschränkung: Sehschwäche und reduzierte Kontrastwahrnehmung
+* Nutzung digitaler Systeme:  Anna nutzt Webanwendungen täglich beruflich und privat. Sie verwendet eine Bildschirmvergrößerung und ist auf klare visuelle Strukturen angewiesen. Feine Unterschiede in Farbe oder Kontrast nimmt sie nur eingeschränkt wahr.
 
 
 ## Motorische Einschränkungen
@@ -23,10 +23,10 @@ Anna Martin 
 
 **Persona**
 Tobias Keimer 
-> Alter: 55 
-> Beruf: Technischer Redakteur 
-> Einschränkung: Eingeschränkte Feinmotorik der Hände
-> Nutzung digitaler Systeme: > Tobias nutzt überwiegend die Tastatur zur Navigation und bedient Webinterfaces nur eingeschränkt mit der Maus. Präzise Hover-Interaktionen sind für ihn schwer umsetzbar.
+* > Alter: 55 
+* > Beruf: Technischer Redakteur 
+* > Einschränkung: Eingeschränkte Feinmotorik der Hände
+* > Nutzung digitaler Systeme: Tobias nutzt überwiegend die Tastatur zur Navigation und bedient Webinterfaces nur eingeschränkt mit der Maus. Präzise Hover-Interaktionen sind für ihn schwer umsetzbar.
 
 ## Kognitive Einschränkungen
 - Betreffen mentale Funktionen 
@@ -46,10 +46,10 @@ Tobias Keimer 
 
 **Persona**
 Lea Sonbacher 
-> Alter: 27
- > Beruf: Studentin
- > Einschränkung: Konzentrations- und Verarbeitungsschwierigkeiten
-> Nutzung digitaler Systeme: > Lea nutzt digitale Angebote regelmäßig, fühlt sich jedoch schnell überfordert, wenn Interfaces viele gleichzeitige Reize enthalten oder sich unerwartet verändern.
+* > Alter: 27
+ * > Beruf: Studentin
+ * > Einschränkung: Konzentrations- und Verarbeitungsschwierigkeiten
+* > Nutzung digitaler Systeme:  Lea nutzt digitale Angebote regelmäßig, fühlt sich jedoch schnell überfordert, wenn Interfaces viele gleichzeitige Reize enthalten oder sich unerwartet verändern.
 
 ## Vestibuläre Einschränkungen
 - Beeinträchtigungen des Gleichgewichts- und Orientierungssinn
@@ -58,10 +58,10 @@ Lea Sonbacher 
 
 **Persona**
 Jonas Rudolf
- > Alter: 35
- > Beruf: UX-Designer 
-> Einschränkung: Motion Sensitivity / Schwindelanfälligkeit
-> Nutzung digitaler Systeme: > Jonas arbeitet täglich mit Webinterfaces und reagiert empfindlich auf Bewegung, insbesondere auf unerwartete oder automatische Animationen.
+ * > Alter: 35
+ * > Beruf: UX-Designer 
+* > Einschränkung: Motion Sensitivity / Schwindelanfälligkeit
+* > Nutzung digitaler Systeme:  Jonas arbeitet täglich mit Webinterfaces und reagiert empfindlich auf Bewegung, insbesondere auf unerwartete oder automatische Animationen.
 
 ## Auditive Einschränkungen
 - Beeinträchtigungen von Hörfunktionen
@@ -70,10 +70,10 @@ Jonas Rudolf
 
 **Persona**
 Miriam Leitz 
-> Alter: 29
- > Beruf: Kommunikationsdesignerin 
-> Einschränkung: Hochgradige Schwerhörigkeit
-> Nutzung digitaler Systeme: > Miriam nutzt Webanwendungen ohne Audio oder mit deaktiviertem Ton. Sie ist auf visuelle Rückmeldungen angewiesen, um Systemzustände und Interaktionen zu verstehen.
+* > Alter: 29
+ * > Beruf: Kommunikationsdesignerin 
+* > Einschränkung: Hochgradige Schwerhörigkeit
+* > Nutzung digitaler Systeme:  Miriam nutzt Webanwendungen ohne Audio oder mit deaktiviertem Ton. Sie ist auf visuelle Rückmeldungen angewiesen, um Systemzustände und Interaktionen zu verstehen.
 
 ## Quellen
 - World Wide Web Consortium (W3C). (n.d.). Auditory disabilities. W3C Web Accessibility Initiative.
