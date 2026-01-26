@@ -70,6 +70,7 @@ Lea nutzt digitale Angebote regelmäßig, fühlt sich jedoch schnell überforder
 - Wird zu sensorischen Funktionen und Schmerzen gezählt
 - Reagieren häufig auf visuelle Bewegungsreize
 
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/32f4efe2-1e9f-4514-be70-0fe628ec8efb" />
 **Persona**  
 Jonas Rudolf  
 Alter: 35  
