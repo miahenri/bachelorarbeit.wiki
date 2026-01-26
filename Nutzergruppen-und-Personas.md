@@ -53,6 +53,8 @@ Tobias nutzt überwiegend die Tastatur zur Navigation und bedient Webinterfaces 
   - Lernschwierigkeiten
   - Multiple Sklerose
 
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/80e11c3a-356b-4dd2-ac7e-4faf90245cc9" />
+
 **Persona**  
 Lea Sonbacher  
 Alter: 27  
