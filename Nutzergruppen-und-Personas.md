@@ -3,9 +3,9 @@
 - Schränken Wahrnehmen, Erkennen oder Unterscheiden visueller Informationen ein
 - U.a. Sehschwäche, eingeschränkte Kontrast- oder Farbwahrnehmung, Blindheit
 
+### Persona 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/85877b25-beb4-41c3-9dc5-ea629a37a393" />
 
-**Persona**  
 Anna Martin  
 Alter: 32  
 Beruf: Projektmanagerin  
@@ -25,9 +25,9 @@ Anna nutzt Webanwendungen täglich beruflich und privat. Sie verwendet eine Bild
   - Kraftverlust
 - Werden den neuromuskuloskelettalen und bewegungsbezogenen Funktionen zugeordnet
 
+### Persona
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/79d861da-b7f8-49f2-a1db-a03a16ac416c" />
 
-**Persona**  
 Tobias Keimer  
 Alter: 55  
 Beruf: Technischer Redakteur  
@@ -53,9 +53,9 @@ Tobias nutzt überwiegend die Tastatur zur Navigation und bedient Webinterfaces 
   - Lernschwierigkeiten
   - Multiple Sklerose
 
+### Persona
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/7bce4161-5bef-4ab6-996a-d6d49498c4b0" />
 
-**Persona**  
 Lea Sonbacher  
 Alter: 27  
 Beruf: Studentin  
@@ -70,9 +70,9 @@ Lea nutzt digitale Angebote regelmäßig, fühlt sich jedoch schnell überforder
 - Wird zu sensorischen Funktionen und Schmerzen gezählt
 - Reagieren häufig auf visuelle Bewegungsreize
 
+### Persona
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/32f4efe2-1e9f-4514-be70-0fe628ec8efb" />
-
-**Persona**  
+  
 Jonas Rudolf  
 Alter: 35  
 Beruf: UX-Designer  
@@ -87,9 +87,9 @@ Jonas arbeitet täglich mit Webinterfaces und reagiert empfindlich auf Bewegung,
 - Zum Beispiel Schwerhörigkeit, Gehörlosigkeit
 - Hören häufig nicht viel oder haben Probleme mit Hintergrundgeräuschen
 
+### Persona
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/d391bb23-a6b1-4d2e-91e4-99b9553c5df0" />
-
-**Persona**  
+ 
 Miriam Leitz  
 Alter: 29  
 Beruf: Kommunikationsdesignerin  
