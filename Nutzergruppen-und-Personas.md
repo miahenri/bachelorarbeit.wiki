@@ -25,6 +25,8 @@ Anna nutzt Webanwendungen täglich beruflich und privat. Sie verwendet eine Bild
   - Kraftverlust
 - Werden den neuromuskuloskelettalen und bewegungsbezogenen Funktionen zugeordnet
 
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/79d861da-b7f8-49f2-a1db-a03a16ac416c" />
+
 **Persona**  
 Tobias Keimer  
 Alter: 55  
