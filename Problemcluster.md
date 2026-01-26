@@ -1,4 +1,4 @@
-
+Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den häufigsten Barrieren auf Webseiten führen (im Bezug auf Mikrointeraktionen). Zu jedem Problem werden die Aspekte Beobachtungen, Beispiele und Probleme betrachtet. Außerdem werden die Nutzergruppen aufgeführt, die vom jeweiligen Problem besonders betroffen sind.
 
 ## Rückmeldung nur über einen visuellen „Kanal“: Farbe, Kontrast 
 **Beobachtungen:**
@@ -18,7 +18,7 @@
 - Rückmeldung ist dafür da, dem Nutzer zu verdeutlichen, dass mit dem Element interagiert werden kann
 - Ohne Rückmeldung ist Nutzer möglicherweise nicht klar, dass es ein aktives, klickbares Element ist - Element somit nicht mehr zugängig
 
-Hauptsächlich problematisch für:
+**Hauptsächlich problematisch für:**
 - Visuell eingeschränkte Menschen (besonders Farbenblindheit)
 - Kognitiv eingeschränkte Menschen
 
