@@ -3,6 +3,9 @@
 - Schränken Wahrnehmen, Erkennen oder Unterscheiden visueller Informationen ein
 - U.a. Sehschwäche, eingeschränkte Kontrast- oder Farbwahrnehmung, Blindheit
 
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/85877b25-beb4-41c3-9dc5-ea629a37a393" />
+
 **Persona**  
 Anna Martin  
 Alter: 32  
