@@ -71,6 +71,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 
 **Beispiel:**
 - Stripe: Anmeldung Fehler (Anmeldefeld wackelt horizontal)
+- An/Ausschalter
 
 **Problem:** 
 - Bewegung kann bei beeinträchtigten Menschen zu Unwohlsein (Übelkeit, Schwindel etc.) führen
