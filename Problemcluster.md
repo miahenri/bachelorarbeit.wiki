@@ -6,12 +6,6 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Element bleibt ansonsten gleich, keine Veränderung in Textdicke, Größe, Unterstrichen etc.
 - Rückmeldung teilweise über Verringerung des Kontrasts
 
-**Beispiel:**
-- Stripe: Navigationsleiste Items (Hover: Verringerung Kontrast)
-- Stripe: Links bei Hover werden dunkler
-- Google: Buttons ändern Farbe bei Hover
-- Amazon: Button (Warenkorb) ändert bei Hover fast unmerklich Farbe
-
 **Problem:**
 - Nicht für alle erkennbar
 - Bei Verringerung des Kontrasts wird Element weniger erkenntlich/verschwindet aus Sicht des Nutzers evtl.
@@ -22,6 +16,17 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Visuell eingeschränkte Menschen (besonders Farbenblindheit)
 - Kognitiv eingeschränkte Menschen
 
+**Beispiel:**
+- Stripe: Navigationsleiste Items (Hover: Verringerung Kontrast)
+- Stripe: Links bei Hover werden dunkler
+- Google: Buttons ändern Farbe bei Hover
+- Amazon: Button (Warenkorb) ändert bei Hover fast unmerklich Farbe
+
+**Design Systeme:**
+- Material Design: Zustände werden besonders über subtile Farb- und Kontraständerungen kommuniziert
+- Carbon (IBM): Farbänderungen werden ergänzt durch Unterstreichungen, Fokusrahmen und klare Zustandsunterschiede
+- Apple HIG: Empfiehlt mehrere Wege zur Kommunikation von Feedback, lässt konkrete Ausgestaltung offen
+
 
 ## Hover und Fokus visuell/funktionell nicht gleichwertig
 **Beobachtungen:** 
@@ -29,9 +34,6 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Bei Fokus (Tastatursteuerung) Informationen nicht angezeigt, obwohl funktionell gleiche Ebene
 - Bei Hover häufig Unterschiede in Textdicke, Kontrast, Unterstrichen
 - Bei Tastatursteuerung meist nur Fokusumrandung
-
-**Beispiel:**
-- Stripe: Hover und Fokus von Buttons unterscheidet sich stark
 
 **Problem:**
 - Bei Tastatursteuerung fehlen Informationen
@@ -43,16 +45,20 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Motorisch eingeschränkte Menschen
 - Altersbedingte motorische Einschränkungen
 
+**Beispiel:**
+- Stripe: Hover und Fokus von Buttons unterscheidet sich stark
+
+**Design Systeme:**
+- Material Design: Hover-, Fokus- und Aktivzustände werden ähnlich beschrieben, ohne Forderung nach funktionaler Gleichwertigkeit
+- Carbon (IBM): Fokuszustände werden explizit dokumentiert und visuell hervorgehoben, Hover und Fokus sind näher aneinander angelehnt
+- Apple HIG: Einzelne Zustände werden nicht detailliert beschrieben, Gleichwertigkeit bleibt implizit
+
 
 ## Fokus suggeriert Interaktion, wo keine vorhanden ist
 **Beobachtung:** 
 - Elemente lassen sich mit Tastatursteuerung fokussieren, sind aber nicht klickbar
 - Handelt sich häufig um divs/navs 
 - Bei Klick passiert nichts
-
-**Beispiele:** 
-- Framer: Navigationsleiste Items haben Fokusumrandung, aber sind selbst nicht klickbar, Dropdown Menü über Tastatursteuerung nicht zugänglich
-- (Seite): Buttons doppelt fokussierter
 
 **Probleme:** 
 - Dem Nutzer wird Interaktionsmöglichkeit suggeriert
@@ -62,16 +68,20 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 **Hauptsächlich problematisch für:** 
 - Kognitiv eingeschränkte Nutzer
 
+**Beispiele:** 
+- Framer: Navigationsleiste Items haben Fokusumrandung, aber sind selbst nicht klickbar, Dropdown Menü über Tastatursteuerung nicht zugänglich
+- (Seite): Buttons doppelt fokussiert
+
+**Design Systeme:**
+- Material Design: Definiert Fokuszustände nur für interaktive Elemente
+- Carbon (IBM): Impliziert durch Accessibility Richtlinien, dass nur aktive Elemente fokussiert werden können
+- Apple HIG: Kein Bezug
 
 ## Bewegung als Teil (oder gesamte) Rückmeldung 
 **Beobachtungen:** 
 - Bei Zustandsänderung (z.B. Fehler) bewegt sich Element, um Rückmeldung zu senden
 - Bewegung ist nicht optional, kann nicht ausgestellt werden
 - Bewegung kommt ohne Vorwarnung 
-
-**Beispiel:**
-- Stripe: Anmeldung Fehler (Anmeldefeld wackelt horizontal)
-- An/Ausschalter
 
 **Problem:** 
 - Bewegung kann bei beeinträchtigten Menschen zu Unwohlsein (Übelkeit, Schwindel etc.) führen
@@ -82,15 +92,21 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Vestibulär eingeschränkte Menschen
 - Neurologische Einschränkungen (Migräne, Epilepsie)
 
+**Beispiel:**
+- Stripe: Anmeldung Fehler (Anmeldefeld wackelt horizontal)
+- An/Ausschalter
+
+**Design Systeme:**
+- Material Design: Bewegung als zentrales Gestaltungsmittel (Transitions, Ladeindikatoren, expressive Motion)
+- Carbon (IBM): Bewegung nur wenn es sinnvoll ist/Problem löst/Verstehen des Nutzers verbessert (Evaluation Checklist für Motion), interaktive Elemente meist ohne Bewegung
+- Apple HIG: Empfiehlt explizit mehrere Wege um Feedback zu kommunizieren
+
 
 ## Inhalte erscheinen nur temporär 
 **Beobachtungen:** 
 - Inhalte erscheinen nur bei Hover/Fokus oder auf anderem automatischen Auslöser
 - Verschwinden nach bestimmter Zeit/Auslöser wieder (Hover Ende/Klick)
 - Inhalte teilweise nicht wieder einsehbar
-
-**Beispiel:**
-- Spotify: Navigationsleiste Erklärungen
 
 **Problem:** 
 - Inhalte teilweise an eine Interaktionsform gebunden (Hover/Tastatursteuerung)
@@ -101,6 +117,14 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Kognitiv eingeschränkte Nutzer
 - Menschen, die viel Tastatursteuerung nutzen (bei Ungleichheit von Hover und Fokus)
 
+**Beispiel:**
+- Spotify: Navigationsleiste Erklärungen
+
+**Design Systeme:**
+- Material Design: TBD
+- Carbon (IBM): TBD
+- Apple HIG: TBD
+
 
 ## Mehrere Effekte gleichzeitig 
 **Beobachtungen:**
@@ -109,10 +133,6 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Größe des Elements
 - Kontraste/Schatten
 - Eventuell noch zusätzliche Informationen/Elemente
-
-**Beispiel:**
-- Stripe: Cards Vorschau (Hintergrund + Größe + Zusätzlicher Link)
-- Awwwards: Suchleiste Dropdown Menu öffnet sich (Großes Feld erscheint + Nicht alle Nivigationselemente mehr sichbar + Sucheingabe vergrößert sich + eigentlicher Inhalt wird dunkler) + passiert alles relativ schnell
 
 **Probleme:** 
 - Blickfang nicht eindeutig 
@@ -123,15 +143,21 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Kognitiv eingeschränkte Nutzer
 - Vestibulär eingeschränkte Nutzer
 
+**Beispiel:**
+- Stripe: Cards Vorschau (Hintergrund + Größe + Zusätzlicher Link)
+- Awwwards: Suchleiste Dropdown Menu öffnet sich (Großes Feld erscheint + Nicht alle Nivigationselemente mehr sichbar + Sucheingabe vergrößert sich + eigentlicher Inhalt wird dunkler) + passiert alles relativ schnell
+
+**Design Systeme:**
+- Material Design: TBD
+- Carbon (IBM): TBD
+- Apple HIG: TBD
+
 
 ## Unerwartete Layout oder Positionswechsel
 **Beobachtungen:** 
 - Bei Zustandsänderung ändert sich Layout, Postition oder Größe einzelner Elemente
 - Elemente verschwinden teilweise komplett/sind nicht mehr sichtbar oder klickbar
 - Zeitlich meist schneller Übergang
-
-**Beispiele:**
-- Awwwards: Suchleiste Dropdown Menu öffnet sich (Großes Feld erscheint + Nicht alle Nivigationselemente mehr sichbar + Sucheingabe vergrößert sich + eigentlicher Inhalt wird dunkler) + passiert alles relativ schnell
 
 **Probleme:**
 - Zeitlich schneller Übergang lässt dem Nutzer eventuell nicht genug Zeit sich zu orientieren, was wo hin rutscht
@@ -142,15 +168,20 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Kognitiv eingeschränkte Nutzer
 - Vestibulär eingeschränkte Nutzer
 
+**Beispiele:**
+- Awwwards: Suchleiste Dropdown Menu öffnet sich (Großes Feld erscheint + Nicht alle Nivigationselemente mehr sichbar + Sucheingabe vergrößert sich + eigentlicher Inhalt wird dunkler) + passiert alles relativ schnell
+
+**Design Systeme:**
+- Material Design: TBD
+- Carbon (IBM): TBD
+- Apple HIG: TBD
+
 
 ## Fehlende Adaptivität (Reduced Motion etc.)
 **Beobachtungen:**
 - Webseiten häufig nicht individuell anpassbar
 - Keine Reduced Motion Funktion
 - Erklärungen zur Barrierefreiheit vorhanden, Einstellungen fehlen
-
-**Beispiele:**
-- ServicePortal Berlin: Erklärung zu Barrierefreiheit sagt, dass Seite nur teilweise barrierefrei ist
 
 **Probleme:** 
 - Menschen haben keine alternativen Möglichkeiten um auf Informationen zuzugreifen
@@ -159,3 +190,12 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 
 **Hauptsächlich problematisch für:**
 - Alle betroffen
+
+**Beispiele:**
+- ServicePortal Berlin: Erklärung zu Barrierefreiheit sagt, dass Seite nur teilweise barrierefrei ist
+
+**Design Systeme:**
+- Material Design: TBD
+- Carbon (IBM): TBD
+- Apple HIG: TBD
+
