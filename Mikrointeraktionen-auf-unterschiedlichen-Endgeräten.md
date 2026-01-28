@@ -41,9 +41,6 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 - Visuelle Mikrointeraktionen häufig nicht wahrnehmbar
 - Zustände und Feedback müssen explizit kommuniziert werden
 
-# Mikrointeraktionen auf unterschiedlichen Technologien  
-**Vergleich entlang der vier Bausteine von Mikrointeraktionen**
-
 ---
 
 ## 1. Trigger
