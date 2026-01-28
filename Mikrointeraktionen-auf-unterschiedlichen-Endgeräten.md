@@ -1,5 +1,6 @@
 ## Desktop (Normalfall)
 1. Trigger
+- Hover, Klick, Scroll-basiert
 2. Regeln
 3. Feedback
 4. Loops und Modi
@@ -22,7 +23,7 @@
 3. Feedback
 4. Loops und Modi
 
-## Assistive Technologien (Screenreader, Tastatursteuerung etc.)
+## Assistive Technologien (Screenreader, Tastatursteuerung, Gestiksteuerung, Sprachsteuerung etc.)
 1. Trigger
 2. Regeln
 3. Feedback
