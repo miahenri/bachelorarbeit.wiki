@@ -1,3 +1,19 @@
+## Überblick
+| Design System        | Umgang mit Bewegung | Zustände (Hover / Fokus / Active) | Feedback & Rückmeldung | Reduced Motion |
+|---------------------|---------------------|-----------------------------------|------------------------|---------------|
+| Material Design     | 4                   | 4                                 | 4                      | 1             |
+| Carbon (IBM)        | 3                   | 4                                 | 4                      | 3             |
+| Apple HIG           | 2                   | 2                                 | 4                      | 5             |
+
+### Umgang mit Bewegung
+Material Design nutzt Bewegung intensiv und differenziert, während Carbon Bewegung gezielt einschränkt und Apple sie bewusst reduziert.
+### Zustände
+Material und Carbon definieren Zustände klar, Apple überlässt deren Ausgestaltung stärker der Plattform und dem System.
+### Feedback
+Alle drei Systeme betonen die Bedeutung von Feedback, wobei Apple besonders auf multimodale Rückmeldung setzt.
+### Reduced Motion
+Apple adressiert Reduced Motion am explizitesten und systemischsten, Carbon erwähnt es reflektiert, Material Design bleibt hier weitgehend unspezifisch.
+
 ## Material Design (Google)
 https://m3.material.io/
 
@@ -24,6 +40,8 @@ Nicht gefunden
 Status haben sehr ähnliche Beschreibung - Vermutlich gleichseitig
 https://m3.material.io/foundations/interaction/states/applying-states#71c347c2-dd75-485b-892e-04d2900bd844
 
+### Fazit
+Material Design definiert Zustände und Bewegungen sehr klar und konsistent, setzt dabei jedoch stark auf subtile visuelle Veränderungen und Animationen, ohne Reduced-Motion-Aspekte explizit auszuarbeiten, wodurch potenzielle Barrieren insbesondere für bewegungssensible Nutzer entstehen können.
 
 ## Carbon (IBM)
 https://carbondesignsystem.com/
@@ -61,6 +79,8 @@ https://carbondesignsystem.com/elements/motion/overview/#carbon-in-motion
 ### Sind Hover- und Fokuszustände gleichwertig gedacht?
 Keine Erklärung vorhanden - vermutlich schon gleichwertig gedacht
 
+### Fazit
+Material Design definiert Zustände und Bewegungen sehr klar und konsistent, setzt dabei jedoch stark auf subtile visuelle Veränderungen und Animationen, ohne Reduced-Motion-Aspekte explizit auszuarbeiten, wodurch potenzielle Barrieren insbesondere für bewegungssensible Nutzer*innen entstehen können.
 
 ## Apples Human Interface Guidelines
 https://developer.apple.com/design/human-interface-guidelines
@@ -73,7 +93,6 @@ Accessibility Guidelines: https://developer.apple.com/design/human-interface-gui
 ### Wie werden Zustände (hover, focus, active) visuell kommuniziert?
 - Empfehlung: Mehrere Wege um Feedback zu kommunizieren -> erreicht mehr Leute
 - Keine expliziten Vorgaben für Änderungen für Zustandsänderung (Hover, Klick)
-- 
 
 ### Welche Rolle spielt Bewegung bei Rückmeldungen?
 - „Don’t add motion for the sake of adding motion.“
@@ -95,3 +114,6 @@ Accessibility Guidelines: https://developer.apple.com/design/human-interface-gui
 
 ### Sind Hover- und Fokuszustände gleichwertig gedacht?
 - Keine Beschreibung von einzelnen Zuständen - unklar
+
+### Fazit
+Apples Human Interface Guidelines setzen einen hohen Fokus auf Nutzerpräferenzen und systemweite Accessibility-Einstellungen, behandeln Mikrointeraktionen jedoch auf einer abstrakteren Ebene und lassen konkrete Vorgaben zu Zuständen und Feedback bewusst offen.
