@@ -1,4 +1,4 @@
-Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrachtet. Es werden die unterschiedlichen Eigenschaften der Technologien aufgeführt und anschließend die 4 Bausteine der Mikrointeraktion für die jeweiligen Endgeräte verglichen.
+Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrachtet. Es werden die unterschiedlichen Eigenschaften der Technologien aufgeführt und anschließend die 4 Bausteine der Mikrointeraktion (nach Saffer, 2013) für die jeweiligen Endgeräte verglichen.
 
 ## Typische Eigenschaften der Endgeräte
 ### Desktop (Maus und Tastatur): 
@@ -42,8 +42,10 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 - Zustände und Feedback müssen explizit kommuniziert werden
 
 ---
+Laut dem Produkt Designer und Autor Dan Saffer besteht eine Mikrointeraktion immer aus vier verschiedenen Teilen. 
 
 ## 1. Trigger
+Der Trigger löst die Mikrointeraktion aus. Das kann sowohl das Hovern über einem Element sein, als auch ein Klick oder das Scrollen der Seite. Man unterscheidet hierbei zwischen Benutzer- und Systemauslöser. Eine Mikrointeraktion kann auch mehrere Trigger haben (Safer, 2013, Seite 14 f.).
 
 | Technologie | Typische Trigger | Grenzen / Besonderheiten |
 |------------|------------------|--------------------------|
@@ -54,6 +56,7 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 | **Assistive Technologien** | Fokuswechsel, Sprachbefehle, lineare Navigation | Keine direkten Gesten oder Hover-Trigger |
 
 ## 2. Regeln
+Die Regeln bestimmen das Verhalten, welches der Trigger ausgelöst hat und beschreiben wie die Mikrointeraktion funktioniert. Die Regeln allein bleiben meist unsichtbar und werden erst durch Feedback für den Nutzer zugänglich (Gaffer, 2013, Seite 16 f.).
 
 | Technologie | Möglichkeiten der Zustandslogik | Grenzen / Besonderheiten |
 |------------|----------------------------------|--------------------------|
@@ -64,6 +67,7 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 | **Assistive Technologien** | Lineare, explizite Zustandslogik | Implizite oder versteckte Regeln problematisch |
 
 ## 3. Feedback
+Das Feedback gibt dem Nutzer eine Rückmeldung darüber, was die Mikrointeraktion bewirkt. Dies kann einen Zustandswechsel, Fehler oder Ähnliches beschreiben. Das Feedback kann in visueller, haptischer oder auditiver Form erzeugt werden. Dazu gehören auch Nachrichten auf dem Display sowie Animationen (Saffer, 2013, Seite 17 f.).
 
 | Technologie | Formen von Feedback | Grenzen / Besonderheiten |
 |------------|--------------------|--------------------------|
@@ -74,6 +78,7 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 | **Assistive Technologien** | Akustisches Feedback, Fokusänderungen | Visuelles Feedback oft wirkungslos |
 
 ## 4. Loops & Modi
+Die Loops und Modi beschreiben die Meta Regeln der Mikrointeraktion. Wie lange dauert die Interaktion? Wird sie manuell wieder ausgeschaltet oder entscheidet das System? Was passiert wenn sich Bedingungen ändern? (Safer, 2013, Seite 18 f.)
 
 | Technologie | Typische Loops und Modi | Grenzen / Besonderheiten |
 |------------|-------------------------|--------------------------|
@@ -82,3 +87,8 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 | **Tablet** | Wechsel zwischen Touch-, Stift- und Tastaturmodi | Modi nicht immer eindeutig erkennbar |
 | **Größere Bildschirme** | Sichtbare Modi über große Flächen | Erhöhte Orientierungsanforderungen |
 | **Assistive Technologien** | Lineare Zustände, explizite Modi | Parallele oder visuelle Modi ungeeignet |
+
+---
+## Quellen
+- Saffer, D. (2013). Microinteractions: designing with details. O'Reilly Media, Inc. Sebastopol.
+https://books.google.de/books?hl=de&lr=&id=8KM9H-gSfSYC&oi=fnd&pg=PP1&dq=microinteractions+webdesign+accessibility&ots=6my_W-	ElJb&sig=SmvFtyYaqzbT7xXU5c3E5q66zIg&redir_esc=y#v=onepage&q&f=false 
