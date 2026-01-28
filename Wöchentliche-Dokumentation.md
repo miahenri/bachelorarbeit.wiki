@@ -5,13 +5,13 @@
 
 **KW 4**
 - Detaillierte Analyse der Ursachen der Barrieren
-- Nutzergruppen Einordnung
 - Personas
 - Problemcluster
 
 **KW 3**
 - Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
 - Analyse der Barrieren in gefunden Mikrointeraktionen
+- Nutzergruppen Einordnung
 
 **KW 2**
 - Issue und Milestone Planung 
