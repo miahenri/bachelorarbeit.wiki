@@ -28,6 +28,7 @@ Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikroint
 - Für welche Nutzergruppen ist dies eine Barriere?
 - Welche Mikrointeraktionen gibt es ohne Probleme? 
 - Welche Mikrointeraktionen sind vielleicht sogar förderlich für die Barrierefreiheit?
+- Wie ist der Umgang von Mikrointeraktionen mit Barrierefreiheit in unterschiedlichen Design Systemen?
 
 ## Ableitung Gestaltungsprinzipien
 - erarbeitete Gestaltungsprinzipien
