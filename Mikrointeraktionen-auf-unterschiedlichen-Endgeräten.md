@@ -1,28 +1,28 @@
-Desktop (Normalfall)
+## Desktop (Normalfall)
 1. Trigger
 2. Regeln
 3. Feedback
 4. Loops und Modi
 
-Smartphone
+## Smartphone
 1. Trigger
 2. Regeln
 3. Feedback
 4. Loops und Modi
 
-Tablet
+## Tablet
 1. Trigger
 2. Regeln
 3. Feedback
 4. Loops und Modi
 
-Große Bildschirme (externes Display)
+## Große Bildschirme (externes Display)
 1. Trigger
 2. Regeln
 3. Feedback
 4. Loops und Modi
 
-Assistive Technologien
+## Assistive Technologien (Screenreader, Tastatursteuerung etc.)
 1. Trigger
 2. Regeln
 3. Feedback
