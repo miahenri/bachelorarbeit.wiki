@@ -5,9 +5,9 @@
 | Carbon (IBM)        | 3                   | 4                                 | 4                      | 3             |
 | Apple HIG           | 2                   | 2                                 | 4                      | 5             |
 
-**Umgang mit Bewegung:** Material Design nutzt Bewegung intensiv und differenziert, während Carbon Bewegung gezielt einschränkt und Apple sie bewusst reduziert.
-**Zustände:** Material und Carbon definieren Zustände klar, Apple überlässt deren Ausgestaltung stärker der Plattform und dem System.
-**Feedback:** Alle drei Systeme betonen die Bedeutung von Feedback, wobei Apple besonders auf multimodale Rückmeldung setzt.
+**Umgang mit Bewegung:** Material Design nutzt Bewegung intensiv und differenziert, während Carbon Bewegung gezielt einschränkt und Apple sie bewusst reduziert. <br>
+**Zustände:** Material und Carbon definieren Zustände klar, Apple überlässt deren Ausgestaltung stärker der Plattform und dem System. <br>
+**Feedback:** Alle drei Systeme betonen die Bedeutung von Feedback, wobei Apple besonders auf multimodale Rückmeldung setzt. <br>
 **Reduced Motion:** Apple adressiert Reduced Motion am explizitesten und systemischsten, Carbon erwähnt es reflektiert, Material Design bleibt hier weitgehend unspezifisch.
 
 ## Material Design (Google)
