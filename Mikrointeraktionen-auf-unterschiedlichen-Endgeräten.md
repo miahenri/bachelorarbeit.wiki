@@ -40,3 +40,48 @@ Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrach
 - Fokus als zentrales Interaktionselement
 - Visuelle Mikrointeraktionen häufig nicht wahrnehmbar
 - Zustände und Feedback müssen explizit kommuniziert werden
+
+# Mikrointeraktionen auf unterschiedlichen Technologien  
+**Vergleich entlang der vier Bausteine von Mikrointeraktionen**
+
+---
+
+## 1. Trigger
+
+| Technologie | Typische Trigger | Grenzen / Besonderheiten |
+|------------|------------------|--------------------------|
+| **Desktop (Normalfall)** | Hover, Klick, Doppelklick, Tastaturfokus, Tastatureingaben | Sehr präzise Interaktion, Hover als zentraler Mechanismus |
+| **Smartphone (Touch)** | Tap, Long Press, Swipe, Scroll | Kein Hover, geringere Präzision |
+| **Tablet** | Touch, Stift, optionale Tastatur | Hover nur mit bestimmten Eingabegeräten, wechselnde Trigger |
+| **Größere Bildschirme** | Maus- und Tastaturtrigger wie Desktop | Große Distanzen zwischen Elementen |
+| **Assistive Technologien** | Fokuswechsel, Sprachbefehle, lineare Navigation | Keine direkten Gesten oder Hover-Trigger |
+
+## 2. Regeln
+
+| Technologie | Möglichkeiten der Zustandslogik | Grenzen / Besonderheiten |
+|------------|----------------------------------|--------------------------|
+| **Desktop (Normalfall)** | Komplexe und parallele Zustände möglich (Hover, Fokus, Aktiv) | Implizite Regeln durch Konventionen |
+| **Smartphone (Touch)** | Klare, stabile Zustände notwendig | Keine parallelen Hover-Zustände |
+| **Tablet** | Adaptive Regeln je nach Eingabemethode | Kontextabhängige Inkonsistenzen möglich |
+| **Größere Bildschirme** | Regeln identisch zum Desktop | Wirkung der Regeln verändert sich durch Distanz |
+| **Assistive Technologien** | Lineare, explizite Zustandslogik | Implizite oder versteckte Regeln problematisch |
+
+## 3. Feedback
+
+| Technologie | Formen von Feedback | Grenzen / Besonderheiten |
+|------------|--------------------|--------------------------|
+| **Desktop (Normalfall)** | Farbe, Kontrast, Bewegung, Cursor, Fokusumrandung | Subtile Rückmeldungen oft ausreichend |
+| **Smartphone (Touch)** | Animationen, visuelles Feedback, Haptik | Kleine Bildschirmfläche, kein Hover |
+| **Tablet** | Visuelles Feedback, ggf. Stift- oder Tastaturfeedback | Feedback variiert je nach Modus |
+| **Größere Bildschirme** | Visuelles Feedback wie Desktop | Kleine Änderungen schwerer wahrnehmbar |
+| **Assistive Technologien** | Akustisches Feedback, Fokusänderungen | Visuelles Feedback oft wirkungslos |
+
+## 4. Loops & Modi
+
+| Technologie | Typische Loops und Modi | Grenzen / Besonderheiten |
+|------------|-------------------------|--------------------------|
+| **Desktop (Normalfall)** | Hover-Zustände, klar erkennbare Modi | Hover als temporärer Modus |
+| **Smartphone (Touch)** | Implizite oder verborgene Modi | Keine hoverbasierten Zustände |
+| **Tablet** | Wechsel zwischen Touch-, Stift- und Tastaturmodi | Modi nicht immer eindeutig erkennbar |
+| **Größere Bildschirme** | Sichtbare Modi über große Flächen | Erhöhte Orientierungsanforderungen |
+| **Assistive Technologien** | Lineare Zustände, explizite Modi | Parallele oder visuelle Modi ungeeignet |
