@@ -1,10 +1,16 @@
 ## Januar '26
+**KW 5**
+- Design Systeme auf Barrierefreiheit + Mikrointeraktionen untersucht
+- Mikrointeraktionen auf unterschiedlichen Endgeräten
+
 **KW 4**
 - Detaillierte Analyse der Ursachen der Barrieren
+- Nutzergruppen Einordnung
+- Personas
+- Problemcluster
 
 **KW 3**
 - Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
-- Nutzergruppen zuordnen
 - Analyse der Barrieren in gefunden Mikrointeraktionen
 
 **KW 2**
