@@ -195,7 +195,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - ServicePortal Berlin: Erklärung zu Barrierefreiheit sagt, dass Seite nur teilweise barrierefrei ist
 
 **Design Systeme:**
-- Material Design: TBD
-- Carbon (IBM): TBD
-- Apple HIG: TBD
+- Material Design: Keine expliziten Hinweise auf Reduced Motion oder adaptive Bewegungsreduktion
+- Carbon (IBM): Reduced Motion wird erwähnt und empfohlen, jedoch nicht systematisch oder verbindlich ausgearbeitet
+- Apple HIG: Reduced Motion ist an systemweite Einstellungen gekoppelt, Apps sollen sich explizit anpassen
 
