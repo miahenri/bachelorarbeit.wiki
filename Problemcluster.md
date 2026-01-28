@@ -121,9 +121,9 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Spotify: Navigationsleiste Erklärungen
 
 **Design Systeme:**
-- Material Design: TBD
-- Carbon (IBM): TBD
-- Apple HIG: TBD
+- Material Design: Temporare Inhalte nicht explizit thematisiert
+- Carbon (IBM): In den IBM Accessibility Requirements vorgegeben (Timing Adjustable 2.2.1, Content on Hover or Focus 1.4.13)
+- Apple HIG: Zeitlich begrenzte Elemente/Informationen sollen minimiert werden, am besten manueller Schalter
 
 
 ## Mehrere Effekte gleichzeitig 
