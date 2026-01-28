@@ -91,4 +91,4 @@ Die Loops und Modi beschreiben die Meta Regeln der Mikrointeraktion. Wie lange d
 ---
 ## Quellen
 - Saffer, D. (2013). Microinteractions: designing with details. O'Reilly Media, Inc. Sebastopol.
-https://books.google.de/books?hl=de&lr=&id=8KM9H-gSfSYC&oi=fnd&pg=PP1&dq=microinteractions+webdesign+accessibility&ots=6my_W-	ElJb&sig=SmvFtyYaqzbT7xXU5c3E5q66zIg&redir_esc=y#v=onepage&q&f=false 
+https://books.google.de/books?hl=de&lr=&id=8KM9H-gSfSYC&oi=fnd&pg=PP1&dq=microinteractions+webdesign+accessibility&ots=6my_W-ElJb&sig=SmvFtyYaqzbT7xXU5c3E5q66zIg&redir_esc=y#v=onepage&q&f=false 
