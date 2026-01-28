@@ -72,8 +72,8 @@ Das Feedback gibt dem Nutzer eine Rückmeldung darüber, was die Mikrointeraktio
 | Technologie | Formen von Feedback | Grenzen / Besonderheiten |
 |------------|--------------------|--------------------------|
 | **Desktop (Normalfall)** | Farbe, Kontrast, Bewegung, Cursor, Fokusumrandung | Subtile Rückmeldungen oft ausreichend |
-| **Smartphone (Touch)** | Animationen, visuelles Feedback, Haptik | Kleine Bildschirmfläche, kein Hover |
-| **Tablet** | Visuelles Feedback, ggf. Stift- oder Tastaturfeedback | Feedback variiert je nach Modus |
+| **Smartphone (Touch)** | Animationen, visuelles Feedback, Haptik, Töne | Kleine Bildschirmfläche, kein Hover |
+| **Tablet** | Visuelles Feedback, ggf. Stift- oder Tastaturfeedback, Haptik und Töne möglich aber eher selten | Feedback variiert je nach Modus |
 | **Größere Bildschirme** | Visuelles Feedback wie Desktop | Kleine Änderungen schwerer wahrnehmbar |
 | **Assistive Technologien** | Akustisches Feedback, Fokusänderungen | Visuelles Feedback oft wirkungslos |
 
