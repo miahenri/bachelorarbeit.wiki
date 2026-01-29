@@ -173,7 +173,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 
 **Design Systeme:**
 - Material Design: TBD
-- Carbon (IBM): TBD
+- Carbon (IBM): Nur sehr indirekt erwähnt: Pattern repetition where appropriate is essential to reduce cognitive load, lässt drauf schließen, dass man Layout nicht plötzlich verändern sollte
 - Apple HIG: TBD
 
 
