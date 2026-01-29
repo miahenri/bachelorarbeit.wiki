@@ -150,7 +150,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 **Design Systeme:**
 - Material Design: Nicht aufgeführt
 - Carbon (IBM): Sehr indirekt, nicht explizit erwähnt. IBMs Accessibility Guidelines berufen sich stark auf WCAG 2.2, Problem hier aber auch nur indirekt adressiert (Pause, Stop, Hide)
-- Apple HIG: TBD
+- Apple HIG: Keep actions simple and intuitive. Vor Überforderung durch zu viel Bewegung wird explizit gewarnt, dabei wird sich allerdings nur auf Bewegung bezogen, nicht auf zu viele Effekte generell
 
 
 ## Unerwartete Layout oder Positionswechsel
@@ -197,5 +197,5 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 **Design Systeme:**
 - Material Design: Keine expliziten Hinweise auf Reduced Motion oder adaptive Bewegungsreduktion
 - Carbon (IBM): Reduced Motion wird erwähnt und empfohlen, jedoch nicht systematisch oder verbindlich ausgearbeitet
-- Apple HIG: Reduced Motion ist an systemweite Einstellungen gekoppelt, Apps sollen sich explizit anpassen
+- Apple HIG: Reduced Motion ist an systemweite Einstellungen gekoppelt, Apps sollen sich explizit anpassen (Let people cancel motion.)
 
