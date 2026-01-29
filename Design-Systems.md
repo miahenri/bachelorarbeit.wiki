@@ -46,6 +46,7 @@ Material Design definiert Zustände und Bewegungen sehr klar und konsistent, set
 https://carbondesignsystem.com/
 
 Accessibility Guidelines: https://carbondesignsystem.com/guidelines/accessibility/overview/
+Accessibility Checker: https://www.figma.com/community/plugin/732603254453395948/stark-contrast-accessibility-checker
 
 Haben bei Elementen extra Accessibility Erklärung und Anleitungen -> auch im Bezug auf Mikrointeraktionen (Buttons, Links, etc.)
 
