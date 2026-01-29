@@ -149,7 +149,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 
 **Design Systeme:**
 - Material Design: TBD
-- Carbon (IBM): TBD
+- Carbon (IBM): Sehr indirekt, nicht explizit erwähnt. IBMs Accessibility Guidelines berufen sich stark auf WCAG 2.2, Problem hier aber auch nur indirekt adressiert (Pause, Stop, Hide)
 - Apple HIG: TBD
 
 
