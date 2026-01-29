@@ -172,7 +172,7 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Awwwards: Suchleiste Dropdown Menu öffnet sich (Großes Feld erscheint + Nicht alle Nivigationselemente mehr sichbar + Sucheingabe vergrößert sich + eigentlicher Inhalt wird dunkler) + passiert alles relativ schnell
 
 **Design Systeme:**
-- Material Design: TBD
+- Material Design: Keine expliziten Erwähnungen gefunden
 - Carbon (IBM): Nur sehr indirekt erwähnt: Pattern repetition where appropriate is essential to reduce cognitive load, lässt drauf schließen, dass man Layout nicht plötzlich verändern sollte, bei Übergängen mit Layoutwechsel aufpassen, dass gleiche Elemente deutlich werden
 - Apple HIG: TBD
 
