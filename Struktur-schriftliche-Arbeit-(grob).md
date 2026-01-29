@@ -13,6 +13,7 @@ Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikroint
 ## Theoretischer Rahmen
 - Mikrointeraktionen: Definition, Rolle, Chancen, Probleme
 - Mikrobarrieren auf unterschiedlichen Endgeräten (?)
+- Design Systeme
 - Digitale Barrierefreiheit im Web: Viele Menschen Probleme, Internet wird immer wichtiger -> größere Barrieren für die digitale Teilhabe, Inclusive Design
 - Relevante Standards (WCAG): 2.3.3. Animation from Interaction
 - Relevante Nutzergruppen: vestibuläre, motorische, ... Einschränkungen
@@ -29,6 +30,7 @@ Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikroint
 - Welche Mikrointeraktionen gibt es ohne Probleme? 
 - Welche Mikrointeraktionen sind vielleicht sogar förderlich für die Barrierefreiheit?
 - Wie ist der Umgang von Mikrointeraktionen mit Barrierefreiheit in unterschiedlichen Design Systemen?
+- Wie sehen Mikrointeraktionen auf verschiedenen Endgeräten aus? Gleiche Barrieren? Weniger/Mehr?
 
 ## Ableitung Gestaltungsprinzipien
 - erarbeitete Gestaltungsprinzipien
