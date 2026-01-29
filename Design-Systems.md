@@ -86,6 +86,7 @@ Material Design definiert Zustände und Bewegungen sehr klar und konsistent, set
 https://developer.apple.com/design/human-interface-guidelines
 
 Accessibility Guidelines: https://developer.apple.com/design/human-interface-guidelines/accessibility
+Accessibility Framework: https://developer.apple.com/documentation/Accessibility
 
 - Wird eher auf Apples eigene Elemente eingegangen (Verschiedene Eingaben/Auswahl-Möglichkeiten)
 - Weniger auf Zustände
