@@ -1,14 +1,14 @@
 Im Folgenden werden Mikrointeraktionen auf unterschiedlichen Endgeräten betrachtet. Es werden die unterschiedlichen Eigenschaften der Technologien aufgeführt und anschließend die 4 Bausteine der Mikrointeraktion (nach Saffer, 2013) für die jeweiligen Endgeräte verglichen.
 
 ## Typische Eigenschaften der Endgeräte
-### Desktop (Maus und Tastatur): 
+### Desktop (Maus und Tastatur) 
 - Präziser Zeiger
 - Hover vorhanden
 - Tastaturfokus sichtbar
 - Große Flexibilität bei Triggern und Feedback
 - Sichtbarerer Tastaturfokus möglich
 
-### Desktop mit Trackpadnutzung:
+### Desktop mit Trackpadnutzung
 - Zusätzliche Gesten mit mehreren Fingern möglich
 
 ### Smartphone
