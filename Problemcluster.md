@@ -27,6 +27,10 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Farbänderungen werden ergänzt durch Unterstreichungen, Fokusrahmen und klare Zustandsunterschiede
 - Apple HIG: Empfiehlt mehrere Wege zur Kommunikation von Feedback, lässt konkrete Ausgestaltung offen
 
+**Endgeräte:**
+- Tritt besonders stark auf bei Nutzung von Assistiven Technologien
+- verliert Funktion bei Screenreadernutzung
+
 
 ## Hover und Fokus visuell/funktionell nicht gleichwertig
 **Beobachtungen:** 
@@ -53,6 +57,12 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Fokuszustände werden explizit dokumentiert und visuell hervorgehoben, Hover und Fokus sind näher aneinander angelehnt
 - Apple HIG: Einzelne Zustände werden nicht detailliert beschrieben, Gleichwertigkeit bleibt implizit
 
+**Endgeräte:**
+- Tritt bei Nutzung von herkömmlichem Cursor (Desktop/Maus/Trackpad) und Tastatursteuerung besonders auf
+- Wird meist erst deutlich, wenn Tastatursteuerung verwendet wird
+- Screenreader nutzt meist auch Tastatursteuerung, hat aber keinen Hoverzustand und somit nicht problematisch
+- Bei Smartphone- und Tabletnutzung mit Touch wird Problem nichtig, da es keinen Hover Zustand gibt und Tastaturnutzung meist inkompatibel 
+
 
 ## Fokus suggeriert Interaktion, wo keine vorhanden ist
 **Beobachtung:** 
@@ -76,6 +86,12 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Material Design: Definiert Fokuszustände nur für interaktive Elemente
 - Carbon (IBM): Impliziert durch Accessibility Richtlinien, dass nur aktive Elemente fokussiert werden können
 - Apple HIG: Kein Bezug
+
+**Endgeräte:**
+- Nur bei Tastaturnutzung auffällig
+- Für Screenreader meist nervig aber nicht kritisch, dauert wegen zusätzlichem Fokus länger
+- Bei Touch nicht problematisch, da meist inkompatibel mit Tastatursteuerung
+
 
 ## Bewegung als Teil (oder gesamte) Rückmeldung 
 **Beobachtungen:** 
@@ -101,6 +117,11 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Bewegung nur wenn es sinnvoll ist/Problem löst/Verstehen des Nutzers verbessert (Evaluation Checklist für Motion), interaktive Elemente meist ohne Bewegung
 - Apple HIG: Empfiehlt explizit mehrere Wege um Feedback zu kommunizieren
 
+**Endgeräte:**
+- Tritt bei Smartphone besonders häufig auf, weil kein Hover Zustand vorhanden ist
+- Bei größeren Bildschirmen, größere Bewegungen, Problem wird deutlicher wahrgenommen als auf dem Desktop
+- Bei assistiven Technologien verliert Bewegung als Feedback häufig seine Funktion (Screenreader, Tastaturfokus)
+
 
 ## Inhalte erscheinen nur temporär 
 **Beobachtungen:** 
@@ -124,6 +145,11 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Material Design: Temporare Inhalte nicht explizit thematisiert
 - Carbon (IBM): In den IBM Accessibility Requirements vorgegeben (Timing Adjustable 2.2.1, Content on Hover or Focus 1.4.13)
 - Apple HIG: Zeitlich begrenzte Elemente/Informationen sollen minimiert werden, am besten manueller Schalter
+
+**Endgeräte:**
+- Tritt beim Desktop besonders häufig auf, weil Hover- sowie Fokuszustände verfügbar sind, Zusatzinformationen häufig an Hover gekoppelt
+- Auf Smartphone wird Problem deutlicher weil Hover als Auslöser wegfällt, deswegen durch andere Gesten ersetzt, die zu einem schwierigeren Wiederfinden, der Informationen führt
+- Bei assistiven Technologien verliert Funktion ihre Wirkung komplett, da Screenreader Zeit zum Vorlesen braucht und Infos über DOM zugänglich sein müssen
 
 
 ## Mehrere Effekte gleichzeitig 
@@ -152,6 +178,11 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Sehr indirekt, nicht explizit erwähnt. IBMs Accessibility Guidelines berufen sich stark auf WCAG 2.2, Problem hier aber auch nur indirekt adressiert (Pause, Stop, Hide)
 - Apple HIG: Keep actions simple and intuitive. Vor Überforderung durch zu viel Bewegung wird explizit gewarnt, dabei wird sich allerdings nur auf Bewegung bezogen, nicht auf zu viele Effekte generell
 
+**Endgeräte:**
+- Bei Desktop häufig problematisch weil Rückmeldungen "üppiger" gestaltet werden können
+- Auf Smartphone noch deutlicher wahrgenommen, weil Animationen etc. auf kleiner Fläche deutlicher wahrgenommen
+- Bei assistiven Technologien kein Problem, da Effekte häufig nicht wahrgenommen werden können
+
 
 ## Unerwartete Layout oder Positionswechsel
 **Beobachtungen:** 
@@ -176,6 +207,11 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Nur sehr indirekt erwähnt: Pattern repetition where appropriate is essential to reduce cognitive load, lässt drauf schließen, dass man Layout nicht plötzlich verändern sollte, bei Übergängen mit Layoutwechsel aufpassen, dass gleiche Elemente deutlich werden
 - Apple HIG: TBD
 
+**Endgeräte:**
+- Besonders problematisch bei Desktopnutzern, weil mehrere Triggermöglichnkeiten und Spielraum (Bildschirmplatz) für Layoutänderungen vorhanden
+- Größere Bildschirme verstärken Problem
+- Bei assistiven Technologien Probleme durch Layoutänderung und Fokusreihenfolge
+
 
 ## Fehlende Adaptivität (Reduced Motion etc.)
 **Beobachtungen:**
@@ -199,3 +235,6 @@ Im Folgenden werden die unterschiedlichen Problemcluster aufgeführt, die zu den
 - Carbon (IBM): Reduced Motion wird erwähnt und empfohlen, jedoch nicht systematisch oder verbindlich ausgearbeitet
 - Apple HIG: Reduced Motion ist an systemweite Einstellungen gekoppelt, Apps sollen sich explizit anpassen (Let people cancel motion.)
 
+**Endgeräte:**
+- Auf Smartphone besonders häufig zu sehen, Nutzer wenig Kontrolle über Interface Einstellungen
+- Bei assistiven Technologien (besonders Screenreader) wird das Problem irrelevant, da Bewegung nicht wahrgenommen wird
