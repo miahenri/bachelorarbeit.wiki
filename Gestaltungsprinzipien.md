@@ -32,3 +32,21 @@ Relevant für:
 Hauptsächlich relevant für Nutzer mit motorischen Einschränkungen sowie Nutzer von Screenreadern und Tastatursteuerung
 
 **Before/After Beispiele:** TBD
+
+## Bewegung als unterstützendes nicht zentrales Feedback
+Mikrointeraktionen sollten Bewegung nicht als alleinigen oder zentralen Informationsträger einsetzen. Wird Feedback primär oder ausschließlich über Animationen, Übergänge oder Bewegungen vermittelt, setzt dies voraus, dass Nutzer*innen diese Bewegung wahrnehmen, verarbeiten und tolerieren können. Für bewegungssensible Personen oder Nutzungskontexte mit reduzierter Bewegung führt dies dazu, dass Rückmeldungen abgeschwächt oder vollständig unverständlich werden.
+Stattdessen sollte Bewegung nur eine unterstützende Rolle einnehmen und stets durch gleichwertige statische Rückmeldungen ergänzt werden. Zustandsänderungen müssen auch ohne Bewegung eindeutig erkennbar bleiben, etwa durch klare visuelle Markierungen, textuelle Hinweise oder strukturelle Veränderungen. Zusätzlich sollte die Gestaltung berücksichtigen, dass Bewegung reduziert oder deaktiviert werden kann, ohne dass die Funktionalität oder Verständlichkeit der Mikrointeraktion verloren geht.
+
+**Problemfeld:**
+[Bewegung als Teil (oder gesamte) Rückmeldung](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#bewegung-als-teil-oder-gesamte-rückmeldung)
+
+**Endgeräte** <br>
+Relevant für:
+- Smartphones und Touch-Geräte
+- große Bildschirme mit verstärkter Bewegungswahrnehmung
+- Nutzung mit aktivierten Reduced-Motion-Einstellungen
+
+**Nutzergruppen:**
+Hauptsächlich relevant für Nutzer mit vestibulären Einschränkungen sowie Nutzer mit kognitiven Beeinträchtigungen
+
+**Before/After Beispiele:** TBD
