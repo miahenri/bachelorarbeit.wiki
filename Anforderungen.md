@@ -21,6 +21,7 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Das System sollte die Möglichkeit bieten, Bewegungen zu reduzieren (Reduced Motion Option).
 - Das System sollte die Möglichkeit bieten, die Nutzergruppen mit unterschiedlichen Einschränkungen anzuzeigen.
 - Das System sollte die Möglichkeit bieten, Quellen/Literatur einzusehen.
+- Das System sollte dem Nutzer zu verstehen geben, dass die Beispiele zwar funktional aussehen, jedoch keine wirklichen Funktionen haben.
 
 ## Nicht-Funktionale Anforderungen
 - **Das System sollte sich per Tastatur steuern lassen können.** <br>
