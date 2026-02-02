@@ -1,7 +1,7 @@
 ## Redundante Rückmeldung statt einzelner visueller Signale
 
 ### Bezug zum Problemfeld
-Rückmeldung nur über einen visuellen Kanal (Farbe, Kontrast)
+[Rückmeldung nur über einen visuellen Kanal (Farbe, Kontrast)](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#rückmeldung-nur-über-einen-visuellen-kanal-farbe-kontrast)
 
 ### Erläuterung
 Mikrointeraktionen sollten Rückmeldungen nicht ausschließlich über einen einzelnen visuellen Kanal wie Farbe oder Kontrast vermitteln. Wird Feedback nur über subtile Farbänderungen oder Kontrastunterschiede kommuniziert, setzt dies eine uneingeschränkte visuelle Wahrnehmung voraus und schließt Nutzer*innen mit Sehbeeinträchtigungen, Farbenblindheit oder eingeschränkter Kontrastwahrnehmung teilweise oder vollständig aus.
