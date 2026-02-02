@@ -9,9 +9,6 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Qualitative (nicht-funktionale) Anforderungen
 
 ## Funktionale Anforderungen
-Anforderungen
-
-Funktionale Anforderungen
 - Das System muss/sollte fähig sein/die Möglichkeit bieten, Musik abzuspielen.
 - Das System muss typische Mikrobarrieren und ihre möglichen Barrieren aufzeigen können.
 - Das System muss die erarbeiteten Gestaltungsprinzipien anzeigen.
@@ -27,9 +24,9 @@ Funktionale Anforderungen
 
 ## Nicht-Funktionale Anforderungen
 - **Das System sollte sich per Tastatur steuern lassen können.**
-- **Das System muss den Tastaturfokus visuell deutlich hervorheben. * **
+- **Das System muss den Tastaturfokus visuell deutlich hervorheben. **
 Der Fokusindikator muss sich visuell vom Hintergrund abheben (z. B. Kontrast ≥ 3:1), mindestens 2px breit sein und bei jedem fokussierbaren Element klar sichtbar sein.
-- **Das System sollte interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen. * **
+- **Das System sollte interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen. **
 Alle Buttons und klickbaren Elemente müssen im Browser mindestens 24×24 px groß sein (gemessen mit DevTools)
 - Das System sollte kompatibel für die Nutzung eines Screenreaders sein.
 - Das System muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.
