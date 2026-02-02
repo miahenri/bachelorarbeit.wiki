@@ -11,7 +11,7 @@
 
 **KW 4**
 - Detaillierte Analyse der Ursachen der Barrieren
-- [Personas](/wiki/Nutzergruppen-und-Personas)
+- [Personas](https://github.com/miahenri/bachelorarbeit/wiki/Nutzergruppen-und-Personas)
 - [Problemcluster](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster)
 
 **KW 3**
