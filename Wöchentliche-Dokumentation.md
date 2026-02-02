@@ -15,17 +15,17 @@
 - [Problemcluster](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster)
 
 **KW 3**
-- Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
+- [Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen](https://github.com/miahenri/bachelorarbeit/wiki/Untersuchung-Webinterfaces)
 - Analyse der Barrieren in gefunden Mikrointeraktionen
 - Nutzergruppen Einordnung
 
 **KW 2**
 - Issue und Milestone Planung 
 - Zielbild Ausarbeitung
-- Exposé
-- Stakeholderanalyse
-- Marktanalyse
-- grobe Struktur schriftliche Arbeit
+- [Exposé](https://github.com/miahenri/bachelorarbeit/wiki/Exposé)
+- [Stakeholderanalyse](https://github.com/miahenri/bachelorarbeit/wiki/Stakeholderanalyse)
+- [Marktanalyse](https://github.com/miahenri/bachelorarbeit/wiki/Marktanalyse)
+- [grobe Struktur schriftliche Arbeit](https://github.com/miahenri/bachelorarbeit/wiki/Struktur-schriftliche-Arbeit-(grob))
 - erste Literaturrecherche
 
 ## Dezember '25
