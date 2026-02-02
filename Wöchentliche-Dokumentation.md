@@ -1,4 +1,9 @@
 ## Januar '26
+**KW 6**
+- Anforderungen
+- POC vorbereiten
+- Gestaltungsprinzipien ausformulieren
+
 **KW 5**
 - Design Systeme auf Barrierefreiheit + Mikrointeraktionen untersucht
 - Mikrointeraktionen auf unterschiedlichen Endgeräten
