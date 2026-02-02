@@ -23,16 +23,20 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Das System sollte die Möglichkeit bieten, Quellen/Literatur einzusehen.
 
 ## Nicht-Funktionale Anforderungen
-- **Das System sollte sich per Tastatur steuern lassen können.**
-- **Das System muss den Tastaturfokus visuell deutlich hervorheben. **
+- **Das System sollte sich per Tastatur steuern lassen können.** <br>
+Das System muss vollständig per Tastatur bedienbar sein. Alle interaktiven Funktionen müssen ohne Maus ausschließlich über die Tastatur erreichbar, ausführbar und logisch fokussierbar sein.
+- **Das System muss den Tastaturfokus visuell deutlich hervorheben. ** <br>
 Der Fokusindikator muss sich visuell vom Hintergrund abheben (z. B. Kontrast ≥ 3:1), mindestens 2px breit sein und bei jedem fokussierbaren Element klar sichtbar sein.
-- **Das System sollte interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen. **
+- **Das System sollte interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen. ** <br>
 Alle Buttons und klickbaren Elemente müssen im Browser mindestens 24×24 px groß sein (gemessen mit DevTools)
-- Das System sollte kompatibel für die Nutzung eines Screenreaders sein.
-- Das System muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.
-- Das System sollte für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. <button> statt <div>).
-- Das System sollte Warnungen vor intensiven Bewegungs- oder blitzartigen Sequenzen anzeigen und die Möglichkeit bieten, diese auszuschalten.
-
+- **Das System sollte kompatibel für die Nutzung eines Screenreaders sein.**
+Das System muss vollständig per Tastatur bedienbar sein. Alle interaktiven Funktionen müssen ohne Maus ausschließlich über die Tastatur erreichbar, ausführbar und logisch fokussierbar sein.
+- **Das System muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.**
+Fokussierte Elemente dürfen nicht durch andere Inhalte, Overlays oder Animationen verdeckt werden und müssen jederzeit eindeutig identifizierbar sein.
+- **Das System sollte für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. <button> statt <div>).**
+100 % aller interaktiven Bedienelemente im Code verwenden semantisch richtige HTML-Rollen – überprüfbar durch WCAG-Validator (z. B. WAVE oder axe DevTools).
+- **Das System sollte Warnungen vor intensiven Bewegungs- oder blitzartigen Sequenzen anzeigen und die Möglichkeit bieten, diese auszuschalten.**
+Bewegungsbasierte Rückmeldungen dürfen nicht die einzige Informationsquelle darstellen.
 
 ## Quellen 
 - IEEE. (1990). IEEE Standard Glossary of Software Engineering Terminology. Institute of Electrical and Electronics Engineers. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=159342
