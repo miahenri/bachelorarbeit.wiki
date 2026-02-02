@@ -14,3 +14,21 @@ Relevant für:
 Hauptsächlich relevant für Nutzer mit visuellen Einschränkungen
 
 **Before/After Beispiele:** TBD
+
+## Gleichwertige Interaktionszustände unabhängig von Eingabemethoden
+Mikrointeraktionen sollten Hover- und Fokuszustände visuell und funktional gleichwertig gestalten. Wenn Rückmeldungen, Zusatzinformationen oder Zustandsänderungen ausschließlich an Hover-Zustände geknüpft sind, werden sie nur für Mausnutzende zugänglich. Tastatur- und assistive Nutzungskontexte erhalten dadurch eine eingeschränkte oder unvollständige Interaktionserfahrung.
+Stattdessen sollten alle interaktiven Zustände so konzipiert sein, dass sie unabhängig von der Eingabemethode verständlich und nutzbar sind. Rückmeldungen, die beim Hover erscheinen, müssen ebenso beim Tastaturfokus verfügbar sein und vergleichbare Informationen vermitteln. Dadurch wird sichergestellt, dass Mikrointeraktionen nicht implizit eine bestimmte Eingabeform voraussetzen, sondern konsistent und inklusiv funktionieren.
+
+**Problemfeld:**
+[Hover und Fokus visuell/funktionell nicht gleichwertig](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#hover-und-fokus-visuellfunktionell-nicht-gleichwertig)
+
+**Endgeräte** <br>
+Relevant für:
+- Tastaturnavigation auf Desktop-Geräten
+- Touch-Geräte ohne Hover-Zustand
+- Nutzung assistiver Technologien
+
+**Nutzergruppen:**
+Hauptsächlich relevant für Nutzer mit motorischen Einschränkungen sowie Nutzer von Screenreadern und Tastatursteuerung
+
+**Before/After Beispiele:** TBD
