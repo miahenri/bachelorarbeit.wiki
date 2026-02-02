@@ -1,7 +1,7 @@
 ## Februar '26
 **KW 6**
-- Anforderungen
-- POC vorbereiten
+- [Anforderungen](https://github.com/miahenri/bachelorarbeit/wiki/Anforderungen)
+- [POC](https://github.com/miahenri/bachelorarbeit/wiki/Proof-of-Concept) vorbereiten
 - [Gestaltungsprinzipien](https://github.com/miahenri/bachelorarbeit/wiki/Gestaltungsprinzipien) ausformulieren
 
 ## Januar '26
