@@ -38,6 +38,5 @@
 **KW 49**
 - Themenfindung
 - Concept Map
-- 10 Titel
+- [10 Titel + Zielbilder](https://github.com/miahenri/bachelorarbeit/wiki/Titel-&-Zielbild)
 - Forschungsfragen
-- Zielbilder
