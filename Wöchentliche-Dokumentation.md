@@ -2,17 +2,17 @@
 **KW 6**
 - Anforderungen
 - POC vorbereiten
-- Gestaltungsprinzipien ausformulieren
+- [Gestaltungsprinzipien](https://github.com/miahenri/bachelorarbeit/wiki/Gestaltungsprinzipien) ausformulieren
 
 ## Januar '26
 **KW 5**
-- Design Systeme auf Barrierefreiheit + Mikrointeraktionen untersucht
-- Mikrointeraktionen auf unterschiedlichen Endgeräten
+- [Design Systeme](https://github.com/miahenri/bachelorarbeit/wiki/Design-Systems) auf Barrierefreiheit + Mikrointeraktionen untersucht
+- [Mikrointeraktionen auf unterschiedlichen Endgeräten](https://github.com/miahenri/bachelorarbeit/wiki/Mikrointeraktionen-auf-unterschiedlichen-Endgeräten)
 
 **KW 4**
 - Detaillierte Analyse der Ursachen der Barrieren
-- Personas
-- Problemcluster
+- [Personas](/Nutzergruppen-und-Personas)
+- [Problemcluster](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster)
 
 **KW 3**
 - Alltägliche Webseiten/anwendungen untersucht auf Mikrointeraktionen
