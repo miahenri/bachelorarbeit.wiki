@@ -109,3 +109,4 @@ Miriam nutzt Webanwendungen ohne Audio oder mit deaktiviertem Ton. Sie ist auf v
 - World Wide Web Consortium (W3C). (n.d.). Physical disabilities. W3C Web Accessibility Initiative.  
   https://www.w3.org/WAI/people-use-web/abilities-barriers/physical/
 - Bundschuh, K., Heimlich, U., & Krawitz, R. (Hrsg.). (2007). *Wörterbuch Heilpädagogik: Ein Nachschlagewerk für Studium und pädagogische Praxis* (3., überarbeitete Auflage). Julius Klinkhardt.
+- Bilder erstellt mit Canva AI https://www.canva.com/de_de/ai-image-generator/
