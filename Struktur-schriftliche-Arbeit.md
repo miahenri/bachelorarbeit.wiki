@@ -21,6 +21,7 @@ Animationen in Mikrointeraktionen können Barrieren auslösen
 ## 2 Theoretischer Rahmen
 ### 2.1 Mikrointeraktionen im Web
 - Definition, Rolle, Chancen, Probleme
+- 4 Bausteine von Mikrointeraktionen nach Saffer
 - Mikrobarrieren auf unterschiedlichen Endgeräten (?)
 
 ### 2.2 Digitale Barrierefreiheit im Web 
