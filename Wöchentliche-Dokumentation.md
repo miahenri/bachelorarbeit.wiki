@@ -3,6 +3,7 @@
 - [Anforderungen](https://github.com/miahenri/bachelorarbeit/wiki/Anforderungen)
 - [POC](https://github.com/miahenri/bachelorarbeit/wiki/Proof-of-Concept) vorbereiten
 - [Gestaltungsprinzipien](https://github.com/miahenri/bachelorarbeit/wiki/Gestaltungsprinzipien) ausformulieren
+- Auswahl von Mikrointeraktionen für Before/After Beispiele
 
 ## Januar '26
 **KW 5**
