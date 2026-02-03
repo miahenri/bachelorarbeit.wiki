@@ -1,4 +1,4 @@
-## 1. Einleitung
+## 1 Einleitung
 **Motivation:** Webanwendungen immer interaktiver und dynamischer, mehr Mikrointeraktionen 
 
 ### 1.1 Problemstellung:
@@ -10,8 +10,15 @@ Animationen in Mikrointeraktionen können Barrieren auslösen
 - Ausarbeitung von Gestaltungsprinzipien, begleitende Webanwendung präsentiert Ergebnisse inkl. Vorher-/Nacher-Beispiele
 
 ### 1.3  Aufbau der Arbeit
+- Einleitung
+- Theorie
+- Methodik
+- Analyse Mikrointeraktionen
+- Ableitung Gestaltungsprinzipien
+- Diskussion
+- Fazit
 
-## 2. Theoretischer Rahmen
+## 2 Theoretischer Rahmen
 ### 2.1 Mikrointeraktionen im Web
 - Definition, Rolle, Chancen, Probleme
 - Mikrobarrieren auf unterschiedlichen Endgeräten (?)
@@ -25,37 +32,40 @@ Animationen in Mikrointeraktionen können Barrieren auslösen
 - Reduced Motion und systemseitige Präferenzen
 - Einordnung von Mikrointeraktionen im Kontext Inclusive Design und Design Systeme
 
-
-## Methodik
+## 3 Methodik
 - Aufbauende Phasen (Vorbereitungsphase, Analyse Mikrointeraktionen und Barrieren, Ableitung Prinzipien, Evaluation)
 - Kanban Board
 
-## Analyse bestehender Mikrointeraktionen
-- Welche Mikrointeraktionen gibt es? Welche sind typisch?
-- Wo liegen typische Barrieren?
-- Wie entstehen diese Barrieren? Wo sind die Probleme? 
-- Für welche Nutzergruppen ist dies eine Barriere?
-- Welche Mikrointeraktionen gibt es ohne Probleme? 
-- Welche Mikrointeraktionen sind vielleicht sogar förderlich für die Barrierefreiheit?
-- Wie ist der Umgang von Mikrointeraktionen mit Barrierefreiheit in unterschiedlichen Design Systemen?
-- Wie sehen Mikrointeraktionen auf verschiedenen Endgeräten aus? Gleiche Barrieren? Weniger/Mehr?
+## 4 Analyse bestehender Mikrointeraktionen
+### 4.1 Typische Mikrointeraktionen im Web
+- Beispiele
+- Untersuchung Webinterfaces
 
-## Ableitung Gestaltungsprinzipien
+### 4.2 Identifikation typischer Barrieren
+- Problemfelder 
+- Wie entstehen diese Barrieren?
+- Betroffene Nutzergruppen
+- Unterschiede und Gemeinsamkeiten auf verschiedenen Endgeräten
+
+## 5 Ableitung Gestaltungsprinzipien
 - erarbeitete Gestaltungsprinzipien
 - Wie könnte beispielsweise eine Mikrointeraktion vor und nach Anwendung des Gestaltungsprinzips aussehen?
 - Warum macht dieses Prinzip Sinn? 
 - Welche Probleme/Barrieren werden mit diesem Problem umgangen?
 
-## Diskussion
+## 6 Diskussion
+### 6.1 Bezug Forschungsfragen
+- Beantwortung Forschungsfragen
+- Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
+- Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
+
+### 6.2 Übertragbarkeit und Grenzen der Ergebnisse
 - Übertragbarkeit
-- Einordnung im Kontext der Forschung
 - Wie gut kann man die Barrieren mit den erarbeiteten Prinzipien umgehen?
 - Wo liegen die Grenzen dieser Barrierefreiheit/Gestaltungsprinzipien?
 - Kann man mit den neuen Gestaltungsprinzipien auch Barrierefreiheit generell fördern (via Mikrointeraktion)?
 
-## Fazit
-- Bezug Forschungsfragen
-- Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
-- Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
-- Wichtigste Erkenntnisse 
+## 7 Fazit
+- Zusammenfassung wichtigster Erkenntnisse
+- Einordnung im Kontext der Forschung
 - Ausblick (Pattern Library, Tests etc.)
