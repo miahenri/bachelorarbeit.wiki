@@ -67,4 +67,22 @@ Relevant für:
 **Nutzergruppen:** 
 Hauptsächlich relevant für Nutzer mit kognitiven Einschränkungen sowie Nutzer von Screenreadern und Tastaturnavigation
 
-**Before/After-Beispiele:** TBD
+**Before/After Beispiele:** TBD
+
+## Klar priorisierte Rückmeldungen statt gleichzeitiger Effekte
+Mikrointeraktionen sollten Rückmeldungen klar priorisieren und nicht mehrere visuelle Effekte gleichzeitig einsetzen. Werden Farbänderungen, Bewegungen, Größenveränderungen, Schatten oder Inhaltseinblendungen parallel verwendet, kann dies zu einer Überlagerung von Signalen führen. Nutzer*innen müssen dann selbst interpretieren, welche Veränderung relevant ist, was die Verständlichkeit und Eindeutigkeit der Rückmeldung beeinträchtigt.
+Stattdessen sollten Mikrointeraktionen so gestaltet sein, dass eine primäre Rückmeldung klar im Vordergrund steht und unterstützende Effekte gezielt und zurückhaltend eingesetzt werden. Eine klare Hierarchie innerhalb der Rückmeldung hilft dabei, die Bedeutung einer Interaktion schnell zu erfassen und reduziert die kognitive Belastung, insbesondere bei komplexeren Interfaces.
+
+**Problemfeld:** 
+[Mehrere Effekte gleichzeitig](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#mehrere-effekte-gleichzeitig)
+
+**Endgeräte:**
+Relevant für:
+- Desktop-Geräte mit komplexen Hover-Interaktionen
+- kleine Bildschirme und Touch-Geräte
+- große Displays mit hoher visueller Distanz
+
+**Nutzergruppen:**
+Hauptsächlich relevant für Nutzer mit kognitiven Einschränkungen sowie Nutzer mit visuellen Einschränkungen
+
+**Before/After Beispiele:** TBD
