@@ -1,14 +1,14 @@
-## Einleitung
-- Motivation:
-Webanwendungen immer interaktiver und dynamischer, mehr Mikrointeraktionen 
-- Problemstellung:
+## 1. Einleitung
+**Motivation:** Webanwendungen immer interaktiver und dynamischer, mehr Mikrointeraktionen 
+
+### 1.1 Problemstellung:
 Animationen in Mikrointeraktionen können Barrieren auslösen
-- Zielsetzung:
-Ausarbeitung von Gestaltungsprinzipien, begleitende Webanwendung präsentiert Ergebnisse inkl. Vorher-/Nacher-Beispiele
-- Forschungsfragen:
-Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
-Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
-- Aufbau der Arbeit
+
+### 1.2 Forschungsfragen und Zielsetzung
+- Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
+- Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
+- Ausarbeitung von Gestaltungsprinzipien, begleitende Webanwendung präsentiert Ergebnisse inkl. Vorher-/Nacher-Beispiele
+### 1.3  Aufbau der Arbeit
 
 ## Theoretischer Rahmen
 - Mikrointeraktionen: Definition, Rolle, Chancen, Probleme
