@@ -50,3 +50,21 @@ Relevant für:
 Hauptsächlich relevant für Nutzer mit vestibulären Einschränkungen sowie Nutzer mit kognitiven Beeinträchtigungen
 
 **Before/After Beispiele:** TBD
+
+## Persistente und wiederauffindbare Inhalte statt flüchtiger Zustände
+Mikrointeraktionen sollten zentrale Informationen nicht ausschließlich temporär oder zustandsabhängig anzeigen. Werden Inhalte nur für kurze Zeit oder ausschließlich in bestimmten Interaktionszuständen wie Hover, Fokus oder während einer Animation eingeblendet, besteht die Gefahr, dass diese Informationen übersehen, nicht rechtzeitig erfasst oder nicht erneut aufgerufen werden können.
+Stattdessen sollten relevante Inhalte entweder dauerhaft sichtbar sein oder jederzeit erneut zugänglich gemacht werden können. Wenn temporäre Einblendungen eingesetzt werden, müssen diese so gestaltet sein, dass Nutzer*innen ausreichend Zeit haben, sie wahrzunehmen, zu verstehen und bei Bedarf wieder aufzurufen. Auf diese Weise wird verhindert, dass wichtige Informationen an flüchtige Interaktionszustände gebunden sind.
+
+**Problemfeld:** 
+[Inhalte erscheinen nur temporär](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#inhalte-erscheinen-nur-temporär)
+
+**Endgeräte:** <br>
+Relevant für:
+- Desktop-Geräte mit Hover-basierten Zusatzinformationen
+- Touch-Geräte ohne Hover-Zustand
+- Nutzung assistiver Technologien
+
+**Nutzergruppen:** 
+Hauptsächlich relevant für Nutzer mit kognitiven Einschränkungen sowie Nutzer von Screenreadern und Tastaturnavigation
+
+**Before/After-Beispiele:** TBD
