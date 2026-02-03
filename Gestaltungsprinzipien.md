@@ -86,3 +86,19 @@ Relevant für:
 Hauptsächlich relevant für Nutzer mit kognitiven Einschränkungen sowie Nutzer mit visuellen Einschränkungen
 
 **Before/After Beispiele:** TBD
+
+## Vorhersehbare und räumlich stabile Zustandsänderungen
+Mikrointeraktionen sollten keine unerwarteten Layout- oder Positionswechsel auslösen, die die räumliche Orientierung der Nutzer*innen beeinträchtigen. Wenn sich Inhalte durch eine Interaktion plötzlich verschieben, neu anordnen oder der sichtbare Bereich der Seite springt, wird der Zusammenhang zwischen Aktion und Reaktion geschwächt. Dies kann zu Verunsicherung führen und erschwert es, den aktuellen Interaktionskontext nachzuvollziehen.
+Stattdessen sollten Zustandsänderungen räumlich stabil und nachvollziehbar gestaltet sein. Veränderungen im Layout müssen vorhersehbar sein und klar kommunizieren, was sich verändert hat und warum. Wenn Inhalte ein- oder ausgeblendet werden, sollte dies ohne abrupte Positionswechsel erfolgen oder so umgesetzt sein, dass der Fokus und die Orientierung der Nutzer*innen erhalten bleiben.
+
+**Problemfeld:** [Unerwartete Layout oder Positionswechsel](https://github.com/miahenri/bachelorarbeit/wiki/Problemcluster#unerwartete-layout-oder-positionswechsel)
+
+**Endgeräte:** <br>
+Relevant für:
+- Desktop-Geräte mit dynamischen Layouts
+- große Bildschirme mit erhöhten Blickdistanzen
+- Tastatur- und Screenreader-Nutzung
+
+**Nutzergruppen:** Hauptsächlich relevant für Nutzer mit kognitiven Einschränkungen sowie Nutzer von Tastatursteuerung und Screenreadern
+
+**Before/After Beispiele:** TBD
