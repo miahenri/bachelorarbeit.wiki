@@ -8,16 +8,23 @@ Animationen in Mikrointeraktionen können Barrieren auslösen
 - Wie beeinflussen spezifische Mikrointeraktionen die Nutzbarkeit digitaler Angebote im Kontext der Barrierefreiheit?
 - Welche Gestaltungsprinzipien eignen sich zur Entwicklung barrierefreier Mikrointeraktionen im Web?
 - Ausarbeitung von Gestaltungsprinzipien, begleitende Webanwendung präsentiert Ergebnisse inkl. Vorher-/Nacher-Beispiele
+
 ### 1.3  Aufbau der Arbeit
 
-## Theoretischer Rahmen
-- Mikrointeraktionen: Definition, Rolle, Chancen, Probleme
+## 2. Theoretischer Rahmen
+### 2.1 Mikrointeraktionen im Web
+- Definition, Rolle, Chancen, Probleme
 - Mikrobarrieren auf unterschiedlichen Endgeräten (?)
-- Design Systeme
-- Digitale Barrierefreiheit im Web: Viele Menschen Probleme, Internet wird immer wichtiger -> größere Barrieren für die digitale Teilhabe, Inclusive Design
-- Relevante Standards (WCAG): 2.3.3. Animation from Interaction
-- Reduced Motion
+
+### 2.2 Digitale Barrierefreiheit im Web 
+- Viele Menschen Probleme, Internet wird immer wichtiger -> größere Barrieren für die digitale Teilhabe, Inclusive Design
+- Relevante Standards (WCAG)
 - Relevante Nutzergruppen: vestibuläre, motorische, ... Einschränkungen
+
+### 2.3 Standards und Gestaltungsansätze
+- Reduced Motion und systemseitige Präferenzen
+- Einordnung von Mikrointeraktionen im Kontext Inclusive Design und Design Systeme
+
 
 ## Methodik
 - Aufbauende Phasen (Vorbereitungsphase, Analyse Mikrointeraktionen und Barrieren, Ableitung Prinzipien, Evaluation)
