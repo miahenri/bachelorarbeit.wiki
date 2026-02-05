@@ -5,6 +5,7 @@
 - [Gestaltungsprinzipien](https://github.com/miahenri/bachelorarbeit/wiki/Gestaltungsprinzipien) ausformulieren
 - Auswahl von Mikrointeraktionen für Before/After Beispiele
 - Struktur schriftliche Arbeit finalisiert
+- Beginn der schriftlichen Arbeit
 
 ## Januar '26
 **KW 5**
