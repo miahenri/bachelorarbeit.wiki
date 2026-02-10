@@ -33,4 +33,3 @@ Die Ergebnis-Website soll Gestaltungsprinzipien zu barrierefreien Mikrointerakti
 - Bei reduzierter Bewegung verschwindet essentielle Rückmeldung
 - Die Komponenten wirken gestalterisch uneinheitlich oder sind nicht konsistent erweiterbar
 
-
