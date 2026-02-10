@@ -17,7 +17,7 @@ Die Ergebnis-Website soll Gestaltungsprinzipien zu barrierefreien Mikrointerakti
     (`prefers-reduced-motion`)
   - Bewegung darf nicht der einzige Informationsträger sein
 
-## Erfolgskriterien
+### Erfolgskriterien
 - Beispiel-Mikrointeraktionen sind direkt auf der Website nutzbar und verhalten sich wie reale Interface-Elemente
 - Alle Beispiele sind vollständig per Tastatur bedienbar, der Fokus ist jederzeit sichtbar und logisch nachvollziehbar
 - Dropdowns und Overlays funktionieren korrekt (öffnen, schließen, Fokus bleibt steuerbar, Escape schließt)
@@ -33,3 +33,9 @@ Die Ergebnis-Website soll Gestaltungsprinzipien zu barrierefreien Mikrointerakti
 - Bei reduzierter Bewegung verschwindet essentielle Rückmeldung
 - Die Komponenten wirken gestalterisch uneinheitlich oder sind nicht konsistent erweiterbar
 
+### Framework Bewertungen
+| Framework    | Positiv                                                                 | Negativ                                                                                                  |
+|--------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Material UI  | Weit verbreitet, konsistentes Zustandsmodell, gute Accessibility-Basis   | Default-Animationen und Zustände, Fokus- und Hover-Logik fest integriert, Motion und Feedback nur bedingt steuerbar |
+| Chakra UI    | Stark auf Accessibility fokussiert, Unterstützung für Tastatursteuerung, klar definierte Zustände | Design-Tokens und Styling stark abstrahiert, Rückmeldung überwiegend farb- und tokenbasiert, wenig Kontrolle über feine Nuancen |
+| Carbon       | Reflektierter Umgang mit Zuständen, Accessibility gut dokumentiert       | Starke Design- und Interaktionsvorgaben, Komponenten als nahezu fertige Lösungen, schwierige Anpassung für kontrastierende Beispiele |
