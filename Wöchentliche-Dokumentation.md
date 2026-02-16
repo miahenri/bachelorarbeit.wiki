@@ -1,4 +1,9 @@
 ## Februar '26
+**KW 7**
+- Low Fidelity Prototyp
+- User Flow
+- UI Design (High Fidelity Prototyp)
+
 **KW 6**
 - [Anforderungen](https://github.com/miahenri/bachelorarbeit/wiki/Anforderungen)
 - [POC](https://github.com/miahenri/bachelorarbeit/wiki/Proof-of-Concept) vorbereiten
