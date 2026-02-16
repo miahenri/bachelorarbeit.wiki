@@ -49,10 +49,14 @@ Animationen in Mikrointeraktionen können Barrieren auslösen
 - Unterschiede und Gemeinsamkeiten auf verschiedenen Endgeräten
 
 ## 5 Ableitung Gestaltungsprinzipien
-- erarbeitete Gestaltungsprinzipien
+### 5.1 Erarbeitete Gestaltungsprinzipien
 - Wie könnte beispielsweise eine Mikrointeraktion vor und nach Anwendung des Gestaltungsprinzips aussehen?
 - Warum macht dieses Prinzip Sinn? 
 - Welche Probleme/Barrieren werden mit diesem Problem umgangen?
+
+### 5.2 Umsetzung der projektbezogenen Webseite
+- Wie wurde die Webseite gestaltet?
+- Worauf wurde besonders geachtet?
 
 ## 6 Diskussion
 ### 6.1 Bezug Forschungsfragen
