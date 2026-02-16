@@ -39,3 +39,7 @@ Die Ergebnis-Website soll Gestaltungsprinzipien zu barrierefreien Mikrointerakti
 | Material UI  | Weit verbreitet, konsistentes Zustandsmodell, gute Accessibility-Basis   | Default-Animationen und Zustände, Fokus- und Hover-Logik fest integriert, Motion und Feedback nur bedingt steuerbar |
 | Chakra UI    | Stark auf Accessibility fokussiert, Unterstützung für Tastatursteuerung, klar definierte Zustände | Design-Tokens und Styling stark abstrahiert, Rückmeldung überwiegend farb- und tokenbasiert, wenig Kontrolle über feine Nuancen |
 | Carbon       | Reflektierter Umgang mit Zuständen, Accessibility gut dokumentiert       | Starke Design- und Interaktionsvorgaben, Komponenten als nahezu fertige Lösungen, schwierige Anpassung für kontrastierende Beispiele |
+
+
+
+---
