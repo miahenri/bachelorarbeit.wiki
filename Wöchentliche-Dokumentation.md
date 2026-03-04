@@ -1,7 +1,10 @@
 ## März '26
+**KW 10**
 - Programmieren der Webseite (HTML, CSS, JS)
 - POC Umsetzung (Interaktive Beispiele)
 - Korrektur der Arbeit + Details (Anhang, Fußnoten etc.)
+- Abschlussvideo
+- Bilddokumentation
 
 ## Februar '26
 **KW 9**
