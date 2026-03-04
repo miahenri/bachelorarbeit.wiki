@@ -1,6 +1,11 @@
+## März '26
+- Programmieren der Webseite (HTML, CSS, JS)
+- POC Umsetzung (Interaktive Beispiele)
+- Korrektur der Arbeit + Details (Anhang, Fußnoten etc.)
+
 ## Februar '26
 **KW 9**
-- Schreiben der schriftlichen Arbeit
+- Fertigstellen der schriftlichen Arbeit
 - Literaturrecherche
 
 **KW 8**
