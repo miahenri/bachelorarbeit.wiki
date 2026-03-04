@@ -9,7 +9,6 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Qualitative (nicht-funktionale) Anforderungen
 
 ## Funktionale Anforderungen
-- Das System muss/sollte fähig sein/die Möglichkeit bieten, Musik abzuspielen.
 - Das System muss typische Mikrobarrieren und ihre möglichen Barrieren aufzeigen können.
 - Das System muss die erarbeiteten Gestaltungsprinzipien anzeigen.
 - Das System muss fähig sein, gute (barrierefreie) Beispiele für die Gestaltungsprinzipien anzuzeigen.
@@ -18,9 +17,7 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Das System muss die Möglichkeit bieten, Animationen zu stoppen.
 - Das System muss die Möglichkeit bieten, mit guten und schlechten Beispiel-Mikrointeraktionen zu interagieren, um zu verdeutlichen wo Probleme liegen und wie diese gelöst werden können.
 - Das System sollte die Möglichkeit bieten, sich dem Nutzer anzupassen (Schriftgröße, Reduced Motion etc.).
-- Das System sollte die Möglichkeit bieten, Bewegungen zu reduzieren (Reduced Motion Option).
 - Das System sollte die Möglichkeit bieten, die Nutzergruppen mit unterschiedlichen Einschränkungen anzuzeigen.
-- Das System sollte die Möglichkeit bieten, Quellen/Literatur einzusehen.
 - Das System sollte dem Nutzer zu verstehen geben, dass die Beispiele zwar funktional aussehen, jedoch keine wirklichen Funktionen haben.
 
 ## Nicht-Funktionale Anforderungen
