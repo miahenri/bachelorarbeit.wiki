@@ -1,4 +1,12 @@
 ## Februar '26
+**KW 9**
+- Schreiben der schriftlichen Arbeit
+- Literaturrecherche
+
+**KW 8**
+- Schreiben der schriftlichen Arbeit
+- Literaturrecherche
+
 **KW 7**
 - Low Fidelity Prototyp
 - User Flow
