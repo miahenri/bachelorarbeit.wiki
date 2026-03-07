@@ -1,3 +1,7 @@
+## Styleguide
+<img alt="styleguide" src="https://github.com/user-attachments/assets/57462683-5744-47cc-a203-df5bcf949814" />
+
+
 ## High-Fidelity Prototyp
 Die projektbegleitende Webseite wurde bewusst minimalistisch gestaltet, um den Fokus auf die dargestellten Mikrointeraktionen und ihre Auswirkungen auf die Barrierefreiheit zu legen. Ein reduziertes Farbschema mit blauen Akzentfarben sorgt für eine klare visuelle Hierarchie und eine ruhige Benutzeroberfläche, die nicht von den eigentlichen Beispielen ablenkt.
 
