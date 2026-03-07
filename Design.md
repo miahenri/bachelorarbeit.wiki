@@ -1,5 +1,6 @@
 ## High-Fidelity Prototyp
-<img alt="ux-design" src="https://github.com/user-attachments/assets/db0f3ba6-60e6-4248-bc71-f6b9d1987399" />
+<img alt="high-fidelity-prototyp-2" src="https://github.com/user-attachments/assets/f9a3c9f5-6c84-4e13-8be6-db110cfbb70d" />
+
 
 ## Low-Fidelity Prototyp
 <img alt="low-fidelity-prototyp" src="https://github.com/user-attachments/assets/c7cd2514-9051-4abf-a38d-2246715ebc32" />
