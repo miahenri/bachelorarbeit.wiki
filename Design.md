@@ -23,4 +23,5 @@ Zusätzliche Informationsbereiche bieten weiterführende Hinweise sowie Verlinku
 <img alt="low-fidelity-prototyp" src="https://github.com/user-attachments/assets/c7cd2514-9051-4abf-a38d-2246715ebc32" />
 
 ## User Flow Entwurf
-![user-flow-draft](https://github.com/user-attachments/assets/cb5daf7e-e6b8-4c25-abae-768640d435ec)
+![photo-log-mia-henrichsmeyer-2026-06](https://github.com/user-attachments/assets/3a8ac478-491c-436d-b0ff-e8f69f5e2ae9)
+
